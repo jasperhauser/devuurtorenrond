@@ -12,18 +12,7 @@
 	<link rel="alternate" hreflang="nl" href="https://www.devuurtorenrond.nl/">
 	<link rel="alternate" hreflang="en" href="https://www.devuurtorenrond.nl/en/">
 	<link rel="alternate" hreflang="x-default" href="https://www.devuurtorenrond.nl/">
-	<script>
-		(function () {
-			var table = Math.random() < 0.5;
-			var base = table ? '/images/boek/hero-spread-table' : '/images/boek/hero-spread';
-			var src = base + '-1250.jpg';
-			var srcset = src + ' 1250w, ' + base + '-2000.jpg 2000w, ' + (table ? base + '-2500.jpg' : base + '.jpg') + ' 2500w';
-			window.__heroSpread = { src: src, srcset: srcset, height: table ? 1007 : 1082 };
-			document.currentScript.insertAdjacentHTML('afterend',
-				'<link rel="preload" as="image" href="' + src + '" imagesrcset="' + srcset + '" imagesizes="100vw" media="(min-width: 769px)" fetchpriority="high">'
-			);
-		}());
-	</script>
+	<link rel="preload" as="image" href="/images/boek/hero-spread-herfst-1250.jpg" imagesrcset="/images/boek/hero-spread-herfst-1250.jpg 1250w, /images/boek/hero-spread-herfst-1600.jpg 1600w, /images/boek/hero-spread-herfst-2000.jpg 2000w" imagesizes="100vw" media="(min-width: 769px)" fetchpriority="high">
 	<link rel="preload" as="image" href="/images/boek/hero-cover-herfst-750.jpg" imagesrcset="/images/boek/hero-cover-herfst-750.jpg 750w, /images/boek/hero-cover-herfst-1250.jpg 1250w, /images/boek/hero-cover-herfst-1626.jpg 1626w" imagesizes="100vw" media="(max-width: 768px)" fetchpriority="high">
 
 	<link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -374,18 +363,7 @@
 	<header class="hero">
 		<picture>
 			<source media="(max-width: 768px)" srcset="images/boek/hero-cover-herfst-750.jpg 750w, images/boek/hero-cover-herfst-1250.jpg 1250w, images/boek/hero-cover-herfst-1626.jpg 1626w" sizes="100vw">
-			<script>
-				(function () {
-					var v = window.__heroSpread || {
-						src: '/images/boek/hero-spread-1250.jpg',
-						srcset: '/images/boek/hero-spread-1250.jpg 1250w, /images/boek/hero-spread-2000.jpg 2000w, /images/boek/hero-spread.jpg 2500w',
-						height: 1082
-					};
-					document.currentScript.insertAdjacentHTML('afterend',
-						'<img class="hero-image" src="' + v.src + '" srcset="' + v.srcset + '" sizes="100vw" alt="De Vuurtoren Rond — spread en omslag van het fotoboek." width="1250" height="' + v.height + '" fetchpriority="high">'
-					);
-				}());
-			</script>
+			<img class="hero-image" src="images/boek/hero-spread-herfst-1250.jpg" srcset="images/boek/hero-spread-herfst-1250.jpg 1250w, images/boek/hero-spread-herfst-1600.jpg 1600w, images/boek/hero-spread-herfst-2000.jpg 2000w" sizes="100vw" alt="De Vuurtoren Rond — opengeslagen fotoboek op een houten tafel." width="1250" height="1007" fetchpriority="high">
 		</picture>
 		<!-- Pers-badge (september-uitgaven Zeilen/Focus) tijdelijk uit:
 		<div class="hero-press-badge-wrap">
