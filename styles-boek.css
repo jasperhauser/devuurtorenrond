@@ -373,12 +373,14 @@ a.button:hover {
 	border-radius: 4px;
 	background: transparent;
 	color: var(--ink-soft);
-	font-size: 1.5rem;
-	line-height: 1;
 	cursor: pointer;
 	opacity: 0.45;
 	transform: translateY(-50%);
 	transition: opacity 0.15s ease;
+}
+
+.lang-banner-close svg {
+	display: block;
 }
 
 .lang-banner-close:hover {
