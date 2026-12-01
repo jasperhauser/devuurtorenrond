@@ -12,8 +12,8 @@
 	<link rel="alternate" hreflang="nl" href="https://www.devuurtorenrond.nl/">
 	<link rel="alternate" hreflang="en" href="https://www.devuurtorenrond.nl/en/">
 	<link rel="alternate" hreflang="x-default" href="https://www.devuurtorenrond.nl/">
-	<link rel="preload" as="image" href="/images/boek/hero-spread-herfst-1250.jpg" imagesrcset="/images/boek/hero-spread-herfst-1250.jpg 1250w, /images/boek/hero-spread-herfst-1600.jpg 1600w, /images/boek/hero-spread-herfst-2000.jpg 2000w" imagesizes="100vw" media="(min-width: 769px)" fetchpriority="high">
-	<link rel="preload" as="image" href="/images/boek/hero-cover-herfst-750.jpg" imagesrcset="/images/boek/hero-cover-herfst-750.jpg 750w, /images/boek/hero-cover-herfst-1250.jpg 1250w, /images/boek/hero-cover-herfst-1626.jpg 1626w" imagesizes="100vw" media="(max-width: 768px)" fetchpriority="high">
+	<link rel="preload" as="image" type="image/avif" href="/images/boek/hero-spread-herfst-1250.avif" imagesrcset="/images/boek/hero-spread-herfst-1250.avif 1250w, /images/boek/hero-spread-herfst-1600.avif 1600w, /images/boek/hero-spread-herfst-2000.avif 2000w" imagesizes="100vw" media="(min-width: 769px)" fetchpriority="high">
+	<link rel="preload" as="image" type="image/avif" href="/images/boek/hero-cover-herfst-750.avif" imagesrcset="/images/boek/hero-cover-herfst-750.avif 750w, /images/boek/hero-cover-herfst-1250.avif 1250w, /images/boek/hero-cover-herfst-1626.avif 1626w" imagesizes="100vw" media="(max-width: 768px)" fetchpriority="high">
 
 	<link rel="icon" href="/favicon.ico" sizes="48x48">
 	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -364,7 +364,11 @@
 	</aside>
 	<header class="hero">
 		<picture>
+			<source media="(max-width: 768px)" type="image/avif" srcset="/images/boek/hero-cover-herfst-750.avif 750w, /images/boek/hero-cover-herfst-1250.avif 1250w, /images/boek/hero-cover-herfst-1626.avif 1626w" sizes="100vw">
+			<source media="(max-width: 768px)" type="image/webp" srcset="/images/boek/hero-cover-herfst-750.webp 750w, /images/boek/hero-cover-herfst-1250.webp 1250w, /images/boek/hero-cover-herfst-1626.webp 1626w" sizes="100vw">
 			<source media="(max-width: 768px)" srcset="/images/boek/hero-cover-herfst-750.jpg 750w, /images/boek/hero-cover-herfst-1250.jpg 1250w, /images/boek/hero-cover-herfst-1626.jpg 1626w" sizes="100vw">
+			<source type="image/avif" srcset="/images/boek/hero-spread-herfst-1250.avif 1250w, /images/boek/hero-spread-herfst-1600.avif 1600w, /images/boek/hero-spread-herfst-2000.avif 2000w" sizes="100vw">
+			<source type="image/webp" srcset="/images/boek/hero-spread-herfst-1250.webp 1250w, /images/boek/hero-spread-herfst-1600.webp 1600w, /images/boek/hero-spread-herfst-2000.webp 2000w" sizes="100vw">
 			<img class="hero-image" src="/images/boek/hero-spread-herfst-1250.jpg" srcset="/images/boek/hero-spread-herfst-1250.jpg 1250w, /images/boek/hero-spread-herfst-1600.jpg 1600w, /images/boek/hero-spread-herfst-2000.jpg 2000w" sizes="100vw" alt="Around the Lighthouse — the photo book open on a wooden table." width="1250" height="1007" fetchpriority="high">
 		</picture>
 		<!-- Pers-badge (september-uitgaven Zeilen/Focus) tijdelijk uit:
