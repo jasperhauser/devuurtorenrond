@@ -251,6 +251,10 @@ audio {display:block; margin:0 auto 8px auto; width:320px;}
 .book-bar-main {display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; border-bottom: none; color: inherit;}
 .book-bar-main:hover {border-bottom: none;}
 .book-bar-cover {flex: none; width: 48px; height: 48px; border-radius: 6px; object-fit: cover; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); background-color: rgba(150, 150, 150, 0.15);}
+/* preview stack: cover in front, page thumbs fanned behind it; spreads into a row on hover (wide pointer screens only, see media query) */
+.book-bar-stack {position: relative; flex: none; display: block; width: 48px; height: 48px; transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);}
+.book-bar-stack .book-bar-cover {position: relative; z-index: 5;}
+.book-bar-thumb {display: none; position: absolute; top: 0; left: 0; width: 48px; height: 48px; border-radius: 6px; object-fit: cover; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); background-color: rgba(150, 150, 150, 0.15); transform-origin: 50% 80%; transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s ease;}
 .book-bar-text {display: flex; flex-direction: column; min-width: 0; line-height: 1.35; font-size: 13px;}
 .book-bar-text strong {font-size: 15px;}
 .book-bar-text span {opacity: 0.75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
@@ -270,6 +274,24 @@ footer.inset {text-align:center; margin-top: 50px; margin-bottom: 50px; opacity:
 footer:hover {opacity:1;}
 
 /* dark mode!! */
+@media screen and (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  .book-bar-thumb {display: block;}
+  .book-bar-thumb:nth-of-type(2) {z-index: 4; transform: translateX(3px) rotate(3deg); opacity: 0.85;}
+  .book-bar-thumb:nth-of-type(3) {z-index: 3; transform: translateX(6px) rotate(6deg); opacity: 0.55;}
+  .book-bar-thumb:nth-of-type(4) {z-index: 2; transform: translateX(8px) rotate(9deg); opacity: 0.25;}
+  .book-bar-thumb:nth-of-type(5) {z-index: 1; transform: none; opacity: 0;}
+  .book-bar-stack {width: 56px;}
+  .book-bar:hover .book-bar-stack {width: 256px;}
+  .book-bar:hover .book-bar-thumb {opacity: 1;}
+  .book-bar:hover .book-bar-thumb:nth-of-type(2) {transform: translateX(52px) rotate(0);}
+  .book-bar:hover .book-bar-thumb:nth-of-type(3) {transform: translateX(104px) rotate(0);}
+  .book-bar:hover .book-bar-thumb:nth-of-type(4) {transform: translateX(156px) rotate(0);}
+  .book-bar:hover .book-bar-thumb:nth-of-type(5) {transform: translateX(208px) rotate(0);}
+}
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-bar-stack, .book-bar-thumb {transition: none;}
+}
 @media (prefers-color-scheme: dark) {
     /* base styles */
     body, h1 {color: #fff;}
@@ -330,7 +352,7 @@ footer:hover {opacity:1;}
 @media screen and (max-width: 640px) {
   .book-bar {left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); gap: 8px; padding: 8px 8px 8px 8px; border-radius: 12px;}
   .book-bar-main {gap: 10px;}
-  .book-bar-cover {width: 40px; height: 40px; border-radius: 5px;}
+  .book-bar-stack, .book-bar-cover {width: 40px; height: 40px; border-radius: 5px;}
   .book-bar-text {font-size: 12px; line-height: 1.3;}
   .book-bar-text strong {font-size: 13px; line-height: 1.25;}
   .book-bar-cta {padding: 8px 10px; font-size: 13px;}

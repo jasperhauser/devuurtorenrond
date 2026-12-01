@@ -1731,6 +1731,10 @@ dialog .next {
 		--gap: 12px;
 	}
 
+	.hero-season-badge strong,
+	.hero-season-badge-sep {
+		display: none;
+	}
 	.editions {
 		grid-template-columns: 1fr;
 	}
