@@ -74,8 +74,10 @@
 	}
 	</script>
 
-	<link rel="preconnect" href="https://fonts.gstatic.com"> 
-	<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+	<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"></noscript>
 
 	<link href="/styles.css" rel="stylesheet">
 	<style>
@@ -131,8 +133,8 @@
 				<div class="row">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/tuin-600.webp 600w, /photos/zomer/tuin-1200.webp 1200w, /photos/zomer/tuin-2000.webp 2000w">
-							<img src="/photos/zomer/tuin-600.jpg" srcset="/photos/zomer/tuin-600.jpg 600w, /photos/zomer/tuin-1200.jpg 1200w, /photos/zomer/tuin-2000.jpg 2000w" width="1160" height="773" alt="Het pad naar het zomerverblijf">
+							<source type="image/webp" srcset="/photos/zomer/tuin-600.webp 600w, /photos/zomer/tuin-1200.webp 1200w, /photos/zomer/tuin-2000.webp 2000w" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px">
+							<img src="/photos/zomer/tuin-600.jpg" srcset="/photos/zomer/tuin-600.jpg 600w, /photos/zomer/tuin-1200.jpg 1200w, /photos/zomer/tuin-2000.jpg 2000w" width="1160" height="773" alt="Het pad naar het zomerverblijf" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px" fetchpriority="high">
 						</picture>
 						<figcaption>Het pad naar het zomerverblijf</figcaption>
 					</figure>
@@ -145,8 +147,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/bijen-bloemen-600.webp 600w, /photos/zomer/bijen-bloemen-1200.webp 1200w">
-							<img src="/photos/zomer/bijen-bloemen-600.jpg" srcset="/photos/zomer/bijen-bloemen-600.jpg 600w, /photos/zomer/bijen-bloemen-1200.jpg 1200w" width="570" height="570" alt="Bezige bij">
+							<source type="image/webp" srcset="/photos/zomer/bijen-bloemen-600.webp 600w, /photos/zomer/bijen-bloemen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/bijen-bloemen-600.jpg" srcset="/photos/zomer/bijen-bloemen-600.jpg 600w, /photos/zomer/bijen-bloemen-1200.jpg 1200w" width="570" height="570" alt="Bezige bij" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Bezige bij</figcaption>
 					</figure>
@@ -154,8 +156,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-bloemen-600.webp 600w, /photos/zomer/moestuin-bloemen-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-bloemen-600.jpg" srcset="/photos/zomer/moestuin-bloemen-600.jpg 600w, /photos/zomer/moestuin-bloemen-1200.jpg 1200w" width="570" height="570" alt="Zonnebloemen">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-bloemen-600.webp 600w, /photos/zomer/moestuin-bloemen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/moestuin-bloemen-600.jpg" srcset="/photos/zomer/moestuin-bloemen-600.jpg 600w, /photos/zomer/moestuin-bloemen-1200.jpg 1200w" width="570" height="570" alt="Zonnebloemen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Zonnebloemen</figcaption>
 					</figure>
@@ -166,8 +168,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-stokken-600.webp 600w, /photos/zomer/moestuin-stokken-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-stokken-600.jpg" srcset="/photos/zomer/moestuin-stokken-600.jpg 600w, /photos/zomer/moestuin-stokken-1200.jpg 1200w" width="570" height="570" alt="Stokken in de moestuin">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-stokken-600.webp 600w, /photos/zomer/moestuin-stokken-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/moestuin-stokken-600.jpg" srcset="/photos/zomer/moestuin-stokken-600.jpg 600w, /photos/zomer/moestuin-stokken-1200.jpg 1200w" width="570" height="570" alt="Stokken in de moestuin" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Stokken in de moestuin</figcaption>
 					</figure>
@@ -175,8 +177,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/bijen-cornelie-600.webp 600w, /photos/zomer/bijen-cornelie-1200.webp 1200w">
-							<img src="/photos/zomer/bijen-cornelie-600.jpg" srcset="/photos/zomer/bijen-cornelie-600.jpg 600w, /photos/zomer/bijen-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie oogst honing van een bijenvolk">
+							<source type="image/webp" srcset="/photos/zomer/bijen-cornelie-600.webp 600w, /photos/zomer/bijen-cornelie-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/bijen-cornelie-600.jpg" srcset="/photos/zomer/bijen-cornelie-600.jpg 600w, /photos/zomer/bijen-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie oogst honing van een bijenvolk" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie oogst honing van een bijenvolk</figcaption>
 					</figure>
@@ -187,8 +189,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/klaprozen-600.webp 600w, /photos/zomer/klaprozen-1200.webp 1200w">
-							<img src="/photos/zomer/klaprozen-600.jpg" srcset="/photos/zomer/klaprozen-600.jpg 600w, /photos/zomer/klaprozen-1200.jpg 1200w" width="570" height="570" alt="Klaprozen in het veld">
+							<source type="image/webp" srcset="/photos/zomer/klaprozen-600.webp 600w, /photos/zomer/klaprozen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/klaprozen-600.jpg" srcset="/photos/zomer/klaprozen-600.jpg 600w, /photos/zomer/klaprozen-1200.jpg 1200w" width="570" height="570" alt="Klaprozen in het veld" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Klaprozen in het veld</figcaption>
 					</figure>
@@ -196,8 +198,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-cornelie-600.webp 600w, /photos/zomer/moestuin-cornelie-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-cornelie-600.jpg" srcset="/photos/zomer/moestuin-cornelie-600.jpg 600w, /photos/zomer/moestuin-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie in de moestuin">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-cornelie-600.webp 600w, /photos/zomer/moestuin-cornelie-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/moestuin-cornelie-600.jpg" srcset="/photos/zomer/moestuin-cornelie-600.jpg 600w, /photos/zomer/moestuin-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie in de moestuin" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie in de moestuin</figcaption>
 					</figure>
@@ -220,8 +222,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/reid-zeis-600.webp 600w, /photos/zomer/reid-zeis-1200.webp 1200w">
-							<img src="/photos/zomer/reid-zeis-600.jpg" srcset="/photos/zomer/reid-zeis-600.jpg 600w, /photos/zomer/reid-zeis-1200.jpg 1200w" width="570" height="570" alt="† Reid met de zeis">
+							<source type="image/webp" srcset="/photos/zomer/reid-zeis-600.webp 600w, /photos/zomer/reid-zeis-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/reid-zeis-600.jpg" srcset="/photos/zomer/reid-zeis-600.jpg 600w, /photos/zomer/reid-zeis-1200.jpg 1200w" width="570" height="570" alt="† Reid met de zeis" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>† Reid met de zeis</figcaption>
 					</figure>
@@ -229,8 +231,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/duiven-til-600.webp 600w, /photos/zomer/duiven-til-1200.webp 1200w">
-							<img src="/photos/zomer/duiven-til-600.jpg" srcset="/photos/zomer/duiven-til-600.jpg 600w, /photos/zomer/duiven-til-1200.jpg 1200w" width="570" height="570" alt="De duiventil">
+							<source type="image/webp" srcset="/photos/zomer/duiven-til-600.webp 600w, /photos/zomer/duiven-til-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/duiven-til-600.jpg" srcset="/photos/zomer/duiven-til-600.jpg 600w, /photos/zomer/duiven-til-1200.jpg 1200w" width="570" height="570" alt="De duiventil" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De duiventil</figcaption>
 					</figure>
@@ -241,8 +243,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/kat-600.webp 600w, /photos/zomer/kat-1200.webp 1200w">
-							<img src="/photos/zomer/kat-600.jpg" srcset="/photos/zomer/kat-600.jpg 600w, /photos/zomer/kat-1200.jpg 1200w" width="570" height="570" alt="De kat op jacht">
+							<source type="image/webp" srcset="/photos/zomer/kat-600.webp 600w, /photos/zomer/kat-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/kat-600.jpg" srcset="/photos/zomer/kat-600.jpg 600w, /photos/zomer/kat-1200.jpg 1200w" width="570" height="570" alt="De kat op jacht" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">De kat op jacht</figcaption>
 					</figure>
@@ -250,8 +252,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/kippen-600.webp 600w, /photos/zomer/kippen-1200.webp 1200w">
-							<img src="/photos/zomer/kippen-600.jpg" srcset="/photos/zomer/kippen-600.jpg 600w, /photos/zomer/kippen-1200.jpg 1200w" width="570" height="570" alt="De vrije kippen">
+							<source type="image/webp" srcset="/photos/zomer/kippen-600.webp 600w, /photos/zomer/kippen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/kippen-600.jpg" srcset="/photos/zomer/kippen-600.jpg 600w, /photos/zomer/kippen-1200.jpg 1200w" width="570" height="570" alt="De vrije kippen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De vrije kippen</figcaption>
 					</figure>
@@ -262,8 +264,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/spoelhoek-600.webp 600w, /photos/zomer/spoelhoek-1200.webp 1200w">
-							<img src="/photos/zomer/spoelhoek-600.jpg" srcset="/photos/zomer/spoelhoek-600.jpg 600w, /photos/zomer/spoelhoek-1200.jpg 1200w" width="570" height="570" alt="De moestuin spoelhoek">
+							<source type="image/webp" srcset="/photos/zomer/spoelhoek-600.webp 600w, /photos/zomer/spoelhoek-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/spoelhoek-600.jpg" srcset="/photos/zomer/spoelhoek-600.jpg 600w, /photos/zomer/spoelhoek-1200.jpg 1200w" width="570" height="570" alt="De moestuin spoelhoek" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De moestuin spoelhoek</figcaption>
 					</figure>
@@ -271,8 +273,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/cornelie-boeket-600.webp 600w, /photos/zomer/cornelie-boeket-1200.webp 1200w">
-							<img src="/photos/zomer/cornelie-boeket-600.jpg" srcset="/photos/zomer/cornelie-boeket-600.jpg 600w, /photos/zomer/cornelie-boeket-1200.jpg 1200w" width="570" height="570" alt="Cornelie bindt een boeket">
+							<source type="image/webp" srcset="/photos/zomer/cornelie-boeket-600.webp 600w, /photos/zomer/cornelie-boeket-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/cornelie-boeket-600.jpg" srcset="/photos/zomer/cornelie-boeket-600.jpg 600w, /photos/zomer/cornelie-boeket-1200.jpg 1200w" width="570" height="570" alt="Cornelie bindt een boeket" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie bindt een boeket</figcaption>
 					</figure>
@@ -292,8 +294,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/kas-tafel-600.webp 600w, /photos/zomer/kas-tafel-1200.webp 1200w">
-							<img src="/photos/zomer/kas-tafel-600.jpg" srcset="/photos/zomer/kas-tafel-600.jpg 600w, /photos/zomer/kas-tafel-1200.jpg 1200w" width="570" height="570" alt="De kas tafel">
+							<source type="image/webp" srcset="/photos/zomer/kas-tafel-600.webp 600w, /photos/zomer/kas-tafel-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/kas-tafel-600.jpg" srcset="/photos/zomer/kas-tafel-600.jpg 600w, /photos/zomer/kas-tafel-1200.jpg 1200w" width="570" height="570" alt="De kas tafel" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De kas tafel</figcaption>
 					</figure>
@@ -301,8 +303,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/kas-600.webp 600w, /photos/zomer/kas-1200.webp 1200w">
-							<img src="/photos/zomer/kas-600.jpg" srcset="/photos/zomer/kas-600.jpg 600w, /photos/zomer/kas-1200.jpg 1200w" width="570" height="570" alt="De kas">
+							<source type="image/webp" srcset="/photos/zomer/kas-600.webp 600w, /photos/zomer/kas-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/kas-600.jpg" srcset="/photos/zomer/kas-600.jpg 600w, /photos/zomer/kas-1200.jpg 1200w" width="570" height="570" alt="De kas" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De kas</figcaption>
 					</figure>
@@ -313,8 +315,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-bonenstaak-600.webp 600w, /photos/zomer/moestuin-bonenstaak-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-bonenstaak-600.jpg" srcset="/photos/zomer/moestuin-bonenstaak-600.jpg 600w, /photos/zomer/moestuin-bonenstaak-1200.jpg 1200w" width="570" height="570" alt="Bonenstaak">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-bonenstaak-600.webp 600w, /photos/zomer/moestuin-bonenstaak-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/moestuin-bonenstaak-600.jpg" srcset="/photos/zomer/moestuin-bonenstaak-600.jpg 600w, /photos/zomer/moestuin-bonenstaak-1200.jpg 1200w" width="570" height="570" alt="Bonenstaak" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Bonenstaak</figcaption>
 					</figure>
@@ -322,8 +324,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-boontjes-600.webp 600w, /photos/zomer/moestuin-boontjes-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-boontjes-600.jpg" srcset="/photos/zomer/moestuin-boontjes-600.jpg 600w, /photos/zomer/moestuin-boontjes-1200.jpg 1200w" width="570" height="570" alt="Sperziebonen">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-boontjes-600.webp 600w, /photos/zomer/moestuin-boontjes-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/moestuin-boontjes-600.jpg" srcset="/photos/zomer/moestuin-boontjes-600.jpg 600w, /photos/zomer/moestuin-boontjes-1200.jpg 1200w" width="570" height="570" alt="Sperziebonen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Sperziebonen</figcaption>
 					</figure>
@@ -334,8 +336,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-courgette-600.webp 600w, /photos/zomer/moestuin-courgette-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-courgette-600.jpg" srcset="/photos/zomer/moestuin-courgette-600.jpg 600w, /photos/zomer/moestuin-courgette-1200.jpg 1200w" width="570" height="570" alt="Ronde courgette (tondo de nice)">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-courgette-600.webp 600w, /photos/zomer/moestuin-courgette-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/moestuin-courgette-600.jpg" srcset="/photos/zomer/moestuin-courgette-600.jpg 600w, /photos/zomer/moestuin-courgette-1200.jpg 1200w" width="570" height="570" alt="Ronde courgette (tondo de nice)" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Ronde courgette (tondo de nice)</figcaption>
 					</figure>
@@ -343,8 +345,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/moestuin-mand-600.webp 600w, /photos/zomer/moestuin-mand-1200.webp 1200w">
-							<img src="/photos/zomer/moestuin-mand-600.jpg" srcset="/photos/zomer/moestuin-mand-600.jpg 600w, /photos/zomer/moestuin-mand-1200.jpg 1200w" width="570" height="570" alt="Italiaanse courgette (costata romanesco)">
+							<source type="image/webp" srcset="/photos/zomer/moestuin-mand-600.webp 600w, /photos/zomer/moestuin-mand-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/moestuin-mand-600.jpg" srcset="/photos/zomer/moestuin-mand-600.jpg 600w, /photos/zomer/moestuin-mand-1200.jpg 1200w" width="570" height="570" alt="Italiaanse courgette (costata romanesco)" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Italiaanse courgette (costata romanesco)</figcaption>
 					</figure>
@@ -369,8 +371,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/vuurtoren-600.webp 600w, /photos/zomer/vuurtoren-1200.webp 1200w">
-							<img src="/photos/zomer/vuurtoren-600.jpg" srcset="/photos/zomer/vuurtoren-600.jpg 600w, /photos/zomer/vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren op de Hylperdyk">
+							<source type="image/webp" srcset="/photos/zomer/vuurtoren-600.webp 600w, /photos/zomer/vuurtoren-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/vuurtoren-600.jpg" srcset="/photos/zomer/vuurtoren-600.jpg 600w, /photos/zomer/vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren op de Hylperdyk" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">De vuurtoren op de Hylperdyk</figcaption>
 					</figure>
@@ -378,8 +380,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/uitzicht-toren-600.webp 600w, /photos/zomer/uitzicht-toren-1200.webp 1200w">
-							<img src="/photos/zomer/uitzicht-toren-600.jpg" srcset="/photos/zomer/uitzicht-toren-600.jpg 600w, /photos/zomer/uitzicht-toren-1200.jpg 1200w" width="570" height="570" alt="Uitzicht vanuit het torentje">
+							<source type="image/webp" srcset="/photos/zomer/uitzicht-toren-600.webp 600w, /photos/zomer/uitzicht-toren-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/uitzicht-toren-600.jpg" srcset="/photos/zomer/uitzicht-toren-600.jpg 600w, /photos/zomer/uitzicht-toren-1200.jpg 1200w" width="570" height="570" alt="Uitzicht vanuit het torentje" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Uitzicht vanuit het torentje</figcaption>
 					</figure>
@@ -391,8 +393,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/dijk-reid-cornelie-600.webp 600w, /photos/zomer/dijk-reid-cornelie-1200.webp 1200w">
-							<img src="/photos/zomer/dijk-reid-cornelie-600.jpg" srcset="/photos/zomer/dijk-reid-cornelie-600.jpg 600w, /photos/zomer/dijk-reid-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie en Reid">
+							<source type="image/webp" srcset="/photos/zomer/dijk-reid-cornelie-600.webp 600w, /photos/zomer/dijk-reid-cornelie-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/dijk-reid-cornelie-600.jpg" srcset="/photos/zomer/dijk-reid-cornelie-600.jpg 600w, /photos/zomer/dijk-reid-cornelie-1200.jpg 1200w" width="570" height="570" alt="Cornelie en Reid" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie en Reid</figcaption>
 					</figure>
@@ -400,8 +402,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/dijk-bloemen-eten-600.webp 600w, /photos/zomer/dijk-bloemen-eten-1200.webp 1200w">
-							<img src="/photos/zomer/dijk-bloemen-eten-600.jpg" srcset="/photos/zomer/dijk-bloemen-eten-600.jpg 600w, /photos/zomer/dijk-bloemen-eten-1200.jpg 1200w" width="570" height="570" alt="Salade van bloemen en groentes">
+							<source type="image/webp" srcset="/photos/zomer/dijk-bloemen-eten-600.webp 600w, /photos/zomer/dijk-bloemen-eten-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/dijk-bloemen-eten-600.jpg" srcset="/photos/zomer/dijk-bloemen-eten-600.jpg 600w, /photos/zomer/dijk-bloemen-eten-1200.jpg 1200w" width="570" height="570" alt="Salade van bloemen en groentes" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Salade van bloemen en groentes</figcaption>
 					</figure>
@@ -412,8 +414,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/tweeluik-1-600.webp 600w, /photos/zomer/tweeluik-1-1200.webp 1200w">
-							<img src="/photos/zomer/tweeluik-1-600.jpg" srcset="/photos/zomer/tweeluik-1-600.jpg 600w, /photos/zomer/tweeluik-1-1200.jpg 1200w" width="570" height="570" alt="Het Soal strand op de achtergrond">
+							<source type="image/webp" srcset="/photos/zomer/tweeluik-1-600.webp 600w, /photos/zomer/tweeluik-1-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/tweeluik-1-600.jpg" srcset="/photos/zomer/tweeluik-1-600.jpg 600w, /photos/zomer/tweeluik-1-1200.jpg 1200w" width="570" height="570" alt="Het Soal strand op de achtergrond" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Het Soal strand op de achtergrond</figcaption>
 					</figure>
@@ -421,8 +423,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/tweeluik-2-600.webp 600w, /photos/zomer/tweeluik-2-1200.webp 1200w">
-							<img src="/photos/zomer/tweeluik-2-600.jpg" srcset="/photos/zomer/tweeluik-2-600.jpg 600w, /photos/zomer/tweeluik-2-1200.jpg 1200w" width="570" height="570" alt="De weides">
+							<source type="image/webp" srcset="/photos/zomer/tweeluik-2-600.webp 600w, /photos/zomer/tweeluik-2-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/tweeluik-2-600.jpg" srcset="/photos/zomer/tweeluik-2-600.jpg 600w, /photos/zomer/tweeluik-2-1200.jpg 1200w" width="570" height="570" alt="De weides" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">De weides</figcaption>
 					</figure>
@@ -441,8 +443,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/veld-schuur-600.webp 600w, /photos/zomer/veld-schuur-1200.webp 1200w">
-							<img src="/photos/zomer/veld-schuur-600.jpg" srcset="/photos/zomer/veld-schuur-600.jpg 600w, /photos/zomer/veld-schuur-1200.jpg 1200w" width="570" height="570" alt="Veld vol van wilde orchideeën">
+							<source type="image/webp" srcset="/photos/zomer/veld-schuur-600.webp 600w, /photos/zomer/veld-schuur-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/veld-schuur-600.jpg" srcset="/photos/zomer/veld-schuur-600.jpg 600w, /photos/zomer/veld-schuur-1200.jpg 1200w" width="570" height="570" alt="Veld vol van wilde orchideeën" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Veld vol van wilde orchideeën</figcaption>
 					</figure>
@@ -450,8 +452,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/veld-orchidee-600.webp 600w, /photos/zomer/veld-orchidee-1200.webp 1200w">
-							<img src="/photos/zomer/veld-orchidee-600.jpg" srcset="/photos/zomer/veld-orchidee-600.jpg 600w, /photos/zomer/veld-orchidee-1200.jpg 1200w" width="570" height="570" alt="Brede orchis">
+							<source type="image/webp" srcset="/photos/zomer/veld-orchidee-600.webp 600w, /photos/zomer/veld-orchidee-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/zomer/veld-orchidee-600.jpg" srcset="/photos/zomer/veld-orchidee-600.jpg 600w, /photos/zomer/veld-orchidee-1200.jpg 1200w" width="570" height="570" alt="Brede orchis" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Brede orchis</figcaption>
 					</figure>
@@ -462,8 +464,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/uitzicht-vuurtoren-600.webp 600w, /photos/zomer/uitzicht-vuurtoren-1200.webp 1200w">
-							<img src="/photos/zomer/uitzicht-vuurtoren-600.jpg" srcset="/photos/zomer/uitzicht-vuurtoren-600.jpg 600w, /photos/zomer/uitzicht-vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren bij nacht">
+							<source type="image/webp" srcset="/photos/zomer/uitzicht-vuurtoren-600.webp 600w, /photos/zomer/uitzicht-vuurtoren-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/zomer/uitzicht-vuurtoren-600.jpg" srcset="/photos/zomer/uitzicht-vuurtoren-600.jpg 600w, /photos/zomer/uitzicht-vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren bij nacht" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De vuurtoren bij nacht</figcaption>
 					</figure>
@@ -471,8 +473,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/zomer/uitzicht-binnen-600.webp 600w, /photos/zomer/uitzicht-binnen-1200.webp 1200w">
-							<img src="/photos/zomer/uitzicht-binnen-600.jpg" srcset="/photos/zomer/uitzicht-binnen-600.jpg 600w, /photos/zomer/uitzicht-binnen-1200.jpg 1200w" width="570" height="570" alt="Zomer schemering">
+							<source type="image/webp" srcset="/photos/zomer/uitzicht-binnen-600.webp 600w, /photos/zomer/uitzicht-binnen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/zomer/uitzicht-binnen-600.jpg" srcset="/photos/zomer/uitzicht-binnen-600.jpg 600w, /photos/zomer/uitzicht-binnen-1200.jpg 1200w" width="570" height="570" alt="Zomer schemering" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Zomer schemering</figcaption>
 					</figure>
@@ -490,8 +492,8 @@
 			<a class="card" href="/herfst" rel="noopener" id="article-herfst">
 				<span class="card-image">
 					<picture>
-						<source type="image/webp" srcset="/images/social-card-herfst-fbefe2.webp 500w, /images/social-card-herfst@2x-fbefe2.webp 1000w">
-						<img src="/images/social-card-herfst-fbefe2.jpg" srcset="/images/social-card-herfst-fbefe2.jpg 500w, /images/social-card-herfst@2x-fbefe2.jpg 1000w" alt="Herfst rond de vuurtoren" width="570" height="285" loading="lazy">
+						<source type="image/webp" srcset="/images/social-card-herfst-fbefe2.webp 500w, /images/social-card-herfst@2x-fbefe2.webp 1000w" sizes="(max-width: 950px) calc(100vw - 40px), 910px">
+						<img src="/images/social-card-herfst-fbefe2.jpg" srcset="/images/social-card-herfst-fbefe2.jpg 500w, /images/social-card-herfst@2x-fbefe2.jpg 1000w" alt="Herfst rond de vuurtoren" width="570" height="285" loading="lazy" sizes="(max-width: 950px) calc(100vw - 40px), 910px" decoding="async">
 					</picture>
 				</span>
 				<span class="card-text">
@@ -508,8 +510,8 @@
 			<div class="w-50">
 				<figure>
 					<picture>
-						<source type="image/webp" srcset="/photos/zomer/bloemen-binnen-600.webp 600w, /photos/zomer/bloemen-binnen-1200.webp 1200w">
-						<img src="/photos/zomer/bloemen-binnen-600.jpg" srcset="/photos/zomer/bloemen-binnen-600.jpg 600w, /photos/zomer/bloemen-binnen-1200.jpg 1200w" alt="Zonnebloemen en dille" width="570" height="570" loading="lazy">
+						<source type="image/webp" srcset="/photos/zomer/bloemen-binnen-600.webp 600w, /photos/zomer/bloemen-binnen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+						<img src="/photos/zomer/bloemen-binnen-600.jpg" srcset="/photos/zomer/bloemen-binnen-600.jpg 600w, /photos/zomer/bloemen-binnen-1200.jpg 1200w" alt="Zonnebloemen en dille" width="570" height="570" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 					</picture>
 					<figcaption>Zonnebloemen en dille</figcaption>
 				</figure>
@@ -569,6 +571,21 @@
 		</div>
 	</section>
 
+
+	<aside class="book-bar" id="book-bar" hidden aria-label="Het fotoboek De Vuurtoren Rond">
+		<a class="book-bar-main" href="/" data-location="season_bar">
+			<img class="book-bar-cover" src="/images/boek/book-bar-cover-96.jpg" srcset="/images/boek/book-bar-cover-96.jpg 1x, /images/boek/book-bar-cover-192.jpg 2x" width="48" height="48" alt="" loading="lazy" decoding="async">
+			<span class="book-bar-text">
+				<strong>Dit verhaal is nu een fotoboek</strong>
+				<span>Hardcover, 172 pagina’s — €49 incl. verzending NL</span>
+			</span>
+			<span class="book-bar-cta">Bekijk het boek</span>
+		</a>
+		<button type="button" class="book-bar-close" aria-label="Sluiten">
+			<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12"/></svg>
+		</button>
+	</aside>
+
 	<footer class="inset">
 		<p>
 			<span>©  2019 - <span id="fyear">2023</span> <a href="http://www.jasperhauser.nl" target="_blank" rel="noopener">Jasper Hauser</a> en <a href="http://www.loekbuter.com" target="_blank" rel="noopener">Loek Buter</a> — Algemeen contact via <a href="mailto:info@devuurtorenrond.nl?subject=De%20Vuurtoren%20Rond">info@devuurtorenrond.nl</a></span>
@@ -579,17 +596,9 @@
 	<script async src="/scripts/readtime.js"></script>
 	<script async src="/scripts/nav.js"></script>
 	<script async src="/scripts/image-viewer-carousel.js"></script>
+	<script src="/scripts/book-bar.js" defer></script>
 
-	<script src="https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
-	<script>
-		(function ($) {
-			window.fnames = new Array();
-			window.ftypes = new Array();
-			fnames[0] = 'EMAIL';
-			ftypes[0] = 'email';
-		}(jQuery));
-		var $mcj = jQuery.noConflict(true);
-	</script>
+	<script src="/scripts/newsletter-lazy.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-9NLQJJC8C7"></script>
 	<script>

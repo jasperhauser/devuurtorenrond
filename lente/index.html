@@ -74,8 +74,10 @@
 	}
 	</script>
 
-	<link rel="preconnect" href="https://fonts.gstatic.com"> 
-	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+	<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"></noscript>
 
 	<link href="/styles.css" rel="stylesheet">
 	<style>
@@ -129,8 +131,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-10-600.webp 600w, /photos/lente/voorjaar-10-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-10-600.jpg" srcset="/photos/lente/voorjaar-10-600.jpg 600w, /photos/lente/voorjaar-10-1200.jpg 1200w" width="570" height="570" alt="Foto van jam potjes die als mini kassen over plantjes staan">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-10-600.webp 600w, /photos/lente/voorjaar-10-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-10-600.jpg" srcset="/photos/lente/voorjaar-10-600.jpg 600w, /photos/lente/voorjaar-10-1200.jpg 1200w" width="570" height="570" alt="Foto van jam potjes die als mini kassen over plantjes staan" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" fetchpriority="high">
 						</picture>
 						<figcaption>Jam potjes als mini kassen</figcaption>
 					</figure>
@@ -138,8 +140,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-11-600.webp 600w, /photos/lente/voorjaar-11-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-11-600.jpg" srcset="/photos/lente/voorjaar-11-600.jpg 600w, /photos/lente/voorjaar-11-1200.jpg 1200w" width="570" height="570" alt="Foto van de moestuin in voorbereiding">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-11-600.webp 600w, /photos/lente/voorjaar-11-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-11-600.jpg" srcset="/photos/lente/voorjaar-11-600.jpg 600w, /photos/lente/voorjaar-11-1200.jpg 1200w" width="570" height="570" alt="Foto van de moestuin in voorbereiding" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De moestuin in voorbereiding</figcaption>
 					</figure>
@@ -165,8 +167,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-15-600.webp 600w, /photos/lente/voorjaar-15-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-15-600.jpg" srcset="/photos/lente/voorjaar-15-600.jpg 600w, /photos/lente/voorjaar-15-1200.jpg 1200w" width="456" height="456" alt="Foto van Cornelie in de kas" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-15-600.webp 600w, /photos/lente/voorjaar-15-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/lente/voorjaar-15-600.jpg" srcset="/photos/lente/voorjaar-15-600.jpg 600w, /photos/lente/voorjaar-15-1200.jpg 1200w" width="456" height="456" alt="Foto van Cornelie in de kas" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" decoding="async">
 						</picture>
 						<figcaption>Cornelie in de kas</figcaption>
 					</figure>
@@ -174,8 +176,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-12-600.webp 600w, /photos/lente/voorjaar-12-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-12-600.jpg" srcset="/photos/lente/voorjaar-12-600.jpg 600w, /photos/lente/voorjaar-12-1200.jpg 1200w" width="684" height="684" alt="Foto van de lunch; een mand vol salade vers uit de tuin" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-12-600.webp 600w, /photos/lente/voorjaar-12-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/lente/voorjaar-12-600.jpg" srcset="/photos/lente/voorjaar-12-600.jpg 600w, /photos/lente/voorjaar-12-1200.jpg 1200w" width="684" height="684" alt="Foto van de lunch; een mand vol salade vers uit de tuin" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" decoding="async">
 						</picture>
 						<figcaption class="caption dark">Lunch; salade uit de tuin</figcaption>
 					</figure>
@@ -188,8 +190,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-1-600.webp 600w, /photos/lente/voorjaar-1-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-1-600.jpg" srcset="/photos/lente/voorjaar-1-600.jpg 600w, /photos/lente/voorjaar-1-1200.jpg 1200w" width="570" height="570" alt="Foto van sneeuwklokjes" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-1-600.webp 600w, /photos/lente/voorjaar-1-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-1-600.jpg" srcset="/photos/lente/voorjaar-1-600.jpg 600w, /photos/lente/voorjaar-1-1200.jpg 1200w" width="570" height="570" alt="Foto van sneeuwklokjes" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 						</picture>
 						<figcaption>Sneeuwklokjes</figcaption>
 					</figure>
@@ -197,8 +199,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-5-600.webp 600w, /photos/lente/voorjaar-5-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-5-600.jpg" srcset="/photos/lente/voorjaar-5-600.jpg 600w, /photos/lente/voorjaar-5-1200.jpg 1200w" width="570" height="570" alt="Foto van narcissen in de boomgaard" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-5-600.webp 600w, /photos/lente/voorjaar-5-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-5-600.jpg" srcset="/photos/lente/voorjaar-5-600.jpg 600w, /photos/lente/voorjaar-5-1200.jpg 1200w" width="570" height="570" alt="Foto van narcissen in de boomgaard" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 						</picture>
 						<figcaption>Narcissen in de boomgaard</figcaption>
 					</figure>
@@ -211,8 +213,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-19-600.webp 600w, /photos/lente/voorjaar-19-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-19-600.jpg" srcset="/photos/lente/voorjaar-19-600.jpg 600w, /photos/lente/voorjaar-19-1200.jpg 1200w" width="684" height="684" alt=" Foto van Cornelie die de moestuin aan harkt" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-19-600.webp 600w, /photos/lente/voorjaar-19-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/lente/voorjaar-19-600.jpg" srcset="/photos/lente/voorjaar-19-600.jpg 600w, /photos/lente/voorjaar-19-1200.jpg 1200w" width="684" height="684" alt=" Foto van Cornelie die de moestuin aan harkt" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" decoding="async">
 						</picture>
 						<figcaption>Cornelie harkt de moestuin aan</figcaption>
 					</figure>
@@ -220,8 +222,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-7-600.webp 600w, /photos/lente/voorjaar-7-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-7-600.jpg" srcset="/photos/lente/voorjaar-7-600.jpg 600w, /photos/lente/voorjaar-7-1200.jpg 1200w" width="456" height="456" alt="Foto van een vaas met narcissen uit de tuin op tafel" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-7-600.webp 600w, /photos/lente/voorjaar-7-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/lente/voorjaar-7-600.jpg" srcset="/photos/lente/voorjaar-7-600.jpg 600w, /photos/lente/voorjaar-7-1200.jpg 1200w" width="456" height="456" alt="Foto van een vaas met narcissen uit de tuin op tafel" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" decoding="async">
 						</picture>
 						<figcaption>Narcissen uit de tuin op tafel</figcaption>
 					</figure>
@@ -240,8 +242,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-8-600.webp 600w, /photos/lente/voorjaar-8-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-8-600.jpg" srcset="/photos/lente/voorjaar-8-600.jpg 600w, /photos/lente/voorjaar-8-1200.jpg 1200w" width="684" height="684" alt="Fot van sneeuwklokjes en paardenbloemen" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-8-600.webp 600w, /photos/lente/voorjaar-8-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/lente/voorjaar-8-600.jpg" srcset="/photos/lente/voorjaar-8-600.jpg 600w, /photos/lente/voorjaar-8-1200.jpg 1200w" width="684" height="684" alt="Fot van sneeuwklokjes en paardenbloemen" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" decoding="async">
 						</picture>
 						<figcaption>Overal sneeuwklokjes</figcaption>
 					</figure>
@@ -249,8 +251,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-17-600.webp 600w, /photos/lente/voorjaar-17-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-17-600.jpg" srcset="/photos/lente/voorjaar-17-600.jpg 600w, /photos/lente/voorjaar-17-1200.jpg 1200w" width="456" height="456" alt="Foto van Cornelie die aan het zaaien is" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-17-600.webp 600w, /photos/lente/voorjaar-17-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/lente/voorjaar-17-600.jpg" srcset="/photos/lente/voorjaar-17-600.jpg 600w, /photos/lente/voorjaar-17-1200.jpg 1200w" width="456" height="456" alt="Foto van Cornelie die aan het zaaien is" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" decoding="async">
 						</picture>
 						<figcaption>Cornelie aan het zaaien</figcaption>
 					</figure>
@@ -261,8 +263,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-18-600.webp 600w, /photos/lente/voorjaar-18-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-18-600.jpg" srcset="/photos/lente/voorjaar-18-600.jpg 600w, /photos/lente/voorjaar-18-1200.jpg 1200w" width="570" height="570" alt="Foto van de moestuin in vroege bloei" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-18-600.webp 600w, /photos/lente/voorjaar-18-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-18-600.jpg" srcset="/photos/lente/voorjaar-18-600.jpg 600w, /photos/lente/voorjaar-18-1200.jpg 1200w" width="570" height="570" alt="Foto van de moestuin in vroege bloei" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 						</picture>
 						<figcaption>De moestuin in vroege bloei</figcaption>
 					</figure>
@@ -270,8 +272,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-6-600.webp 600w, /photos/lente/voorjaar-6-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-6-600.jpg" srcset="/photos/lente/voorjaar-6-600.jpg 600w, /photos/lente/voorjaar-6-1200.jpg 1200w" width="570" height="570" alt="Fot van de bloesem in de Appelboom in knop" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-6-600.webp 600w, /photos/lente/voorjaar-6-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/lente/voorjaar-6-600.jpg" srcset="/photos/lente/voorjaar-6-600.jpg 600w, /photos/lente/voorjaar-6-1200.jpg 1200w" width="570" height="570" alt="Fot van de bloesem in de Appelboom in knop" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 						</picture>
 						<figcaption>Appelboom in knop</figcaption>
 					</figure>
@@ -292,8 +294,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-4-600.webp 600w, /photos/lente/voorjaar-4-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-4-600.jpg" srcset="/photos/lente/voorjaar-4-600.jpg 600w, /photos/lente/voorjaar-4-1200.jpg 1200w" width="684" height="684" alt="Foto van de vuurtoren gezien vanaf de zuid kant van het meertje" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-4-600.webp 600w, /photos/lente/voorjaar-4-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/lente/voorjaar-4-600.jpg" srcset="/photos/lente/voorjaar-4-600.jpg 600w, /photos/lente/voorjaar-4-1200.jpg 1200w" width="684" height="684" alt="Foto van de vuurtoren gezien vanaf de zuid kant van het meertje" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" decoding="async">
 						</picture>
 						<figcaption class="caption dark">De vuurtoren gezien vanaf de andere kant van het meertje</figcaption>
 					</figure>
@@ -301,8 +303,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/lente/voorjaar-3-600.webp 600w, /photos/lente/voorjaar-3-1200.webp 1200w">
-							<img src="/photos/lente/voorjaar-3-600.jpg" srcset="/photos/lente/voorjaar-3-600.jpg 600w, /photos/lente/voorjaar-3-1200.jpg 1200w" width="456" height="456" alt="Portret van Reid op de Hylperdyk" loading="lazy">
+							<source type="image/webp" srcset="/photos/lente/voorjaar-3-600.webp 600w, /photos/lente/voorjaar-3-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/lente/voorjaar-3-600.jpg" srcset="/photos/lente/voorjaar-3-600.jpg 600w, /photos/lente/voorjaar-3-1200.jpg 1200w" width="456" height="456" alt="Portret van Reid op de Hylperdyk" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" decoding="async">
 						</picture>
 						<figcaption class="caption dark">&#8224; Reid op de Hylperdyk</figcaption>
 					</figure>
@@ -325,8 +327,8 @@
 			<a class="card" href="/zomer" rel="noopener" id="article-zomer">
 				<span class="card-image">
 					<picture>
-						<source type="image/webp" srcset="/images/social-card-zomer-fffdf6 500w, /images/social-card-zomer@2x-fffdf6.webp 1000w">
-						<img src="/images/social-card-zomer-fffdf6.jpg" srcset="/images/social-card-zomer-fffdf6.jpg 500w, /images/social-card-zomer@2x-fffdf6.jpg 1000w" alt="Zomer rond de vuurtoren" width="570" height="285" loading="lazy">
+						<source type="image/webp" srcset="/images/social-card-zomer-fffdf6 500w, /images/social-card-zomer@2x-fffdf6.webp 1000w" sizes="(max-width: 950px) calc(100vw - 40px), 910px">
+						<img src="/images/social-card-zomer-fffdf6.jpg" srcset="/images/social-card-zomer-fffdf6.jpg 500w, /images/social-card-zomer@2x-fffdf6.jpg 1000w" alt="Zomer rond de vuurtoren" width="570" height="285" loading="lazy" sizes="(max-width: 950px) calc(100vw - 40px), 910px" decoding="async">
 					</picture>
 				</span>
 				<span class="card-text">
@@ -344,8 +346,8 @@
 			<div class="w-50" style="position: relative;">
 				<figure>
 					<picture>
-						<source type="image/webp" srcset="/photos/lente/voorjaar-2-600.webp 600w, /photos/lente/voorjaar-2-1200.webp 1200w ">
-						<img src="/photos/lente/voorjaar-2-600.jpg" srcset="/photos/lente/voorjaar-2-600.jpg 600w, /photos/lente/voorjaar-2-1200.jpg 1200w " alt="Foto van een kleine vaasje met sneeuwklokjes" width="570" height="570" loading="lazy">
+						<source type="image/webp" srcset="/photos/lente/voorjaar-2-600.webp 600w, /photos/lente/voorjaar-2-1200.webp 1200w " sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+						<img src="/photos/lente/voorjaar-2-600.jpg" srcset="/photos/lente/voorjaar-2-600.jpg 600w, /photos/lente/voorjaar-2-1200.jpg 1200w " alt="Foto van een kleine vaasje met sneeuwklokjes" width="570" height="570" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 					</picture>
 					<figcaption>Sneeuwklokjes</figcaption>
 				</figure>
@@ -405,6 +407,21 @@
 		</div>
 	</section>
 
+
+	<aside class="book-bar" id="book-bar" hidden aria-label="Het fotoboek De Vuurtoren Rond">
+		<a class="book-bar-main" href="/" data-location="season_bar">
+			<img class="book-bar-cover" src="/images/boek/book-bar-cover-96.jpg" srcset="/images/boek/book-bar-cover-96.jpg 1x, /images/boek/book-bar-cover-192.jpg 2x" width="48" height="48" alt="" loading="lazy" decoding="async">
+			<span class="book-bar-text">
+				<strong>Dit verhaal is nu een fotoboek</strong>
+				<span>Hardcover, 172 pagina’s — €49 incl. verzending NL</span>
+			</span>
+			<span class="book-bar-cta">Bekijk het boek</span>
+		</a>
+		<button type="button" class="book-bar-close" aria-label="Sluiten">
+			<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12"/></svg>
+		</button>
+	</aside>
+
 	<footer class="inset">
 		<p>
 			<span>©  2019 - <span id="fyear">2023</span> <a href="http://www.jasperhauser.nl" target="_blank" rel="noopener">Jasper Hauser</a> en <a href="http://www.loekbuter.com" target="_blank" rel="noopener">Loek Buter</a> — Algemeen contact via <a href="mailto:info@devuurtorenrond.nl?subject=De%20Vuurtoren%20Rond">info@devuurtorenrond.nl</a></span>
@@ -415,17 +432,9 @@
 	<script async src="/scripts/readtime.js"></script>
 	<script async src="/scripts/nav.js"></script>
 	<script async src="/scripts/image-viewer-carousel.js"></script>
+	<script src="/scripts/book-bar.js" defer></script>
 
-	<script src="https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
-	<script>
-		(function ($) {
-			window.fnames = new Array();
-			window.ftypes = new Array();
-			fnames[0] = 'EMAIL';
-			ftypes[0] = 'email';
-		}(jQuery));
-		var $mcj = jQuery.noConflict(true);
-	</script>
+	<script src="/scripts/newsletter-lazy.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-9NLQJJC8C7"></script>
 	<script>

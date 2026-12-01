@@ -74,8 +74,10 @@
 	}
 	</script>
 
-	<link rel="preconnect" href="https://fonts.gstatic.com"> 
-	<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+	<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"></noscript>
 
 	<link href="/styles.css" rel="stylesheet">
 	<style>
@@ -134,8 +136,8 @@
 				<div class="row">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/meertje-vuurtoren-600.webp 600w, /photos/herfst/meertje-vuurtoren-1200.webp 1200w, /photos/herfst/meertje-vuurtoren-2000.webp 2000w">
-							<img src="/photos/herfst/meertje-vuurtoren-1200.jpg" srcset="/photos/herfst/meertje-vuurtoren-600.jpg 600w, /photos/herfst/meertje-vuurtoren-1200.jpg 1200w, /photos/herfst/meertje-vuurtoren-2000.jpg 2000w" width="1160" height="773" alt="De vuurtoren in de herfstzon">
+							<source type="image/webp" srcset="/photos/herfst/meertje-vuurtoren-600.webp 600w, /photos/herfst/meertje-vuurtoren-1200.webp 1200w, /photos/herfst/meertje-vuurtoren-2000.webp 2000w" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px">
+							<img src="/photos/herfst/meertje-vuurtoren-1200.jpg" srcset="/photos/herfst/meertje-vuurtoren-600.jpg 600w, /photos/herfst/meertje-vuurtoren-1200.jpg 1200w, /photos/herfst/meertje-vuurtoren-2000.jpg 2000w" width="1160" height="773" alt="De vuurtoren in de herfstzon" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px" fetchpriority="high">
 						</picture>
 						<figcaption>De vuurtoren in de herfstzon</figcaption>
 					</figure>
@@ -149,8 +151,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/boomgaard-lijsterbes-600.webp 600w, /photos/herfst/boomgaard-lijsterbes-1200.webp 1200w">
-							<img src="/photos/herfst/boomgaard-lijsterbes-1200.jpg" srcset="/photos/herfst/boomgaard-lijsterbes-600.jpg 600w, /photos/herfst/boomgaard-lijsterbes-1200.jpg 1200w" width="570" height="570" alt="Rijpe lijsterbessen in de boomgaard">
+							<source type="image/webp" srcset="/photos/herfst/boomgaard-lijsterbes-600.webp 600w, /photos/herfst/boomgaard-lijsterbes-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/boomgaard-lijsterbes-1200.jpg" srcset="/photos/herfst/boomgaard-lijsterbes-600.jpg 600w, /photos/herfst/boomgaard-lijsterbes-1200.jpg 1200w" width="570" height="570" alt="Rijpe lijsterbessen in de boomgaard" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Rijpe lijsterbessen in de boomgaard</figcaption>
 					</figure>
@@ -158,8 +160,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/meertje-bootje-600.webp 600w, /photos/herfst/meertje-bootje-1200.webp 1200w">
-							<img src="/photos/herfst/meertje-bootje-1200.jpg" srcset="/photos/herfst/meertje-bootje-600.jpg 600w, /photos/herfst/meertje-bootje-1200.jpg 1200w" width="570" height="570" alt="Cornelie transporteert hout per boot over het meertje">
+							<source type="image/webp" srcset="/photos/herfst/meertje-bootje-600.webp 600w, /photos/herfst/meertje-bootje-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/meertje-bootje-1200.jpg" srcset="/photos/herfst/meertje-bootje-600.jpg 600w, /photos/herfst/meertje-bootje-1200.jpg 1200w" width="570" height="570" alt="Cornelie transporteert hout per boot over het meertje" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie transporteert hout per boot over het meertje</figcaption>
 					</figure>
@@ -170,8 +172,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-tekening-600.webp 600w, /photos/herfst/binnen-tekening-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-tekening-1200.jpg" srcset="/photos/herfst/binnen-tekening-600.jpg 600w, /photos/herfst/binnen-tekening-1200.jpg 1200w" width="570" height="570" alt="Potlood schets van een bootje in vol tuig">
+							<source type="image/webp" srcset="/photos/herfst/binnen-tekening-600.webp 600w, /photos/herfst/binnen-tekening-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/binnen-tekening-1200.jpg" srcset="/photos/herfst/binnen-tekening-600.jpg 600w, /photos/herfst/binnen-tekening-1200.jpg 1200w" width="570" height="570" alt="Potlood schets van een bootje in vol tuig" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Potlood schets van een bootje in vol tuig</figcaption>
 					</figure>
@@ -179,8 +181,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/reid-portret-600.webp 600w, /photos/herfst/reid-portret-1200.webp 1200w">
-							<img src="/photos/herfst/reid-portret-1200.jpg" srcset="/photos/herfst/reid-portret-600.jpg 600w, /photos/herfst/reid-portret-1200.jpg 1200w" width="570" height="570" alt="† Reid">
+							<source type="image/webp" srcset="/photos/herfst/reid-portret-600.webp 600w, /photos/herfst/reid-portret-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/reid-portret-1200.jpg" srcset="/photos/herfst/reid-portret-600.jpg 600w, /photos/herfst/reid-portret-1200.jpg 1200w" width="570" height="570" alt="† Reid" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>† Reid</figcaption>
 					</figure>
@@ -202,8 +204,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-bokken-schuur-600.webp 600w, /photos/herfst/buiten-bokken-schuur-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-bokken-schuur-1200.jpg" srcset="/photos/herfst/buiten-bokken-schuur-600.jpg 600w, /photos/herfst/buiten-bokken-schuur-1200.jpg 1200w" width="570" height="570" alt="Bokkenschuur">
+							<source type="image/webp" srcset="/photos/herfst/buiten-bokken-schuur-600.webp 600w, /photos/herfst/buiten-bokken-schuur-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/buiten-bokken-schuur-1200.jpg" srcset="/photos/herfst/buiten-bokken-schuur-600.jpg 600w, /photos/herfst/buiten-bokken-schuur-1200.jpg 1200w" width="570" height="570" alt="Bokkenschuur" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Bokkenschuur</figcaption>
 					</figure>
@@ -211,8 +213,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-wilg-600.webp 600w, /photos/herfst/buiten-wilg-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-wilg-1200.jpg" srcset="/photos/herfst/buiten-wilg-600.jpg 600w, /photos/herfst/buiten-wilg-1200.jpg 1200w" width="570" height="570" alt="Een vers geknotte wilg">
+							<source type="image/webp" srcset="/photos/herfst/buiten-wilg-600.webp 600w, /photos/herfst/buiten-wilg-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/buiten-wilg-1200.jpg" srcset="/photos/herfst/buiten-wilg-600.jpg 600w, /photos/herfst/buiten-wilg-1200.jpg 1200w" width="570" height="570" alt="Een vers geknotte wilg" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Een vers geknotte wilg</figcaption>
 					</figure>
@@ -223,8 +225,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/cornelie-kat-600.webp 600w, /photos/herfst/cornelie-kat-1200.webp 1200w">
-							<img src="/photos/herfst/cornelie-kat-1200.jpg" srcset="/photos/herfst/cornelie-kat-600.jpg 600w, /photos/herfst/cornelie-kat-1200.jpg 1200w" width="570" height="570" alt="Cornelie met een van de vele katten">
+							<source type="image/webp" srcset="/photos/herfst/cornelie-kat-600.webp 600w, /photos/herfst/cornelie-kat-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/cornelie-kat-1200.jpg" srcset="/photos/herfst/cornelie-kat-600.jpg 600w, /photos/herfst/cornelie-kat-1200.jpg 1200w" width="570" height="570" alt="Cornelie met een van de vele katten" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie met een van de vele katten</figcaption>
 					</figure>
@@ -232,8 +234,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/tuin-beeldje-600.webp 600w, /photos/herfst/tuin-beeldje-1200.webp 1200w">
-							<img src="/photos/herfst/tuin-beeldje-1200.jpg" srcset="/photos/herfst/tuin-beeldje-600.jpg 600w, /photos/herfst/tuin-beeldje-1200.jpg 1200w" width="570" height="570" alt="Door Reid gemaakt houten beeldje van een aalscholver">
+							<source type="image/webp" srcset="/photos/herfst/tuin-beeldje-600.webp 600w, /photos/herfst/tuin-beeldje-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/tuin-beeldje-1200.jpg" srcset="/photos/herfst/tuin-beeldje-600.jpg 600w, /photos/herfst/tuin-beeldje-1200.jpg 1200w" width="570" height="570" alt="Door Reid gemaakt houten beeldje van een aalscholver" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Door Reid gemaakt houten beeldje van een aalscholver</figcaption>
 					</figure>
@@ -244,8 +246,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/duiven-til-600.webp 600w, /photos/herfst/duiven-til-1200.webp 1200w">
-							<img src="/photos/herfst/duiven-til-1200.jpg" srcset="/photos/herfst/duiven-til-600.jpg 600w, /photos/herfst/duiven-til-1200.jpg 1200w" width="570" height="570" alt="De duiventil">
+							<source type="image/webp" srcset="/photos/herfst/duiven-til-600.webp 600w, /photos/herfst/duiven-til-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/duiven-til-1200.jpg" srcset="/photos/herfst/duiven-til-600.jpg 600w, /photos/herfst/duiven-til-1200.jpg 1200w" width="570" height="570" alt="De duiventil" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De duiventil</figcaption>
 					</figure>
@@ -253,8 +255,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/cornelie-portret-600.webp 600w, /photos/herfst/cornelie-portret-1200.webp 1200w">
-							<img src="/photos/herfst/cornelie-portret-1200.jpg" srcset="/photos/herfst/cornelie-portret-600.jpg 600w, /photos/herfst/cornelie-portret-1200.jpg 1200w" width="570" height="570" alt="Cornelie">
+							<source type="image/webp" srcset="/photos/herfst/cornelie-portret-600.webp 600w, /photos/herfst/cornelie-portret-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/cornelie-portret-1200.jpg" srcset="/photos/herfst/cornelie-portret-600.jpg 600w, /photos/herfst/cornelie-portret-1200.jpg 1200w" width="570" height="570" alt="Cornelie" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie</figcaption>
 					</figure>
@@ -265,8 +267,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-schedels-600.webp 600w, /photos/herfst/buiten-schedels-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-schedels-1200.jpg" srcset="/photos/herfst/buiten-schedels-600.jpg 600w, /photos/herfst/buiten-schedels-1200.jpg 1200w" width="570" height="570" alt="Enkele schedels van geiten en bokken ter nagedachtenis">
+							<source type="image/webp" srcset="/photos/herfst/buiten-schedels-600.webp 600w, /photos/herfst/buiten-schedels-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/buiten-schedels-1200.jpg" srcset="/photos/herfst/buiten-schedels-600.jpg 600w, /photos/herfst/buiten-schedels-1200.jpg 1200w" width="570" height="570" alt="Enkele schedels van geiten en bokken ter nagedachtenis" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Enkele schedels van geiten en bokken ter nagedachtenis</figcaption>
 					</figure>
@@ -274,8 +276,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/dijk-schapen-600.webp 600w, /photos/herfst/dijk-schapen-1200.webp 1200w">
-							<img src="/photos/herfst/dijk-schapen-1200.jpg" srcset="/photos/herfst/dijk-schapen-600.jpg 600w, /photos/herfst/dijk-schapen-1200.jpg 1200w" width="570" height="570" alt="Schapen van de buurman op de dijk">
+							<source type="image/webp" srcset="/photos/herfst/dijk-schapen-600.webp 600w, /photos/herfst/dijk-schapen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/dijk-schapen-1200.jpg" srcset="/photos/herfst/dijk-schapen-600.jpg 600w, /photos/herfst/dijk-schapen-1200.jpg 1200w" width="570" height="570" alt="Schapen van de buurman op de dijk" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Schapen van de buurman op de dijk</figcaption>
 					</figure>
@@ -295,8 +297,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/boomgaard-600.webp 600w, /photos/herfst/boomgaard-1200.webp 1200w">
-							<img src="/photos/herfst/boomgaard-1200.jpg" srcset="/photos/herfst/boomgaard-600.jpg 600w, /photos/herfst/boomgaard-1200.jpg 1200w" width="570" height="570" alt="De laatste appels worden geplukt">
+							<source type="image/webp" srcset="/photos/herfst/boomgaard-600.webp 600w, /photos/herfst/boomgaard-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/boomgaard-1200.jpg" srcset="/photos/herfst/boomgaard-600.jpg 600w, /photos/herfst/boomgaard-1200.jpg 1200w" width="570" height="570" alt="De laatste appels worden geplukt" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De laatste appels worden geplukt</figcaption>
 					</figure>
@@ -304,8 +306,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-werktplaats-appels-600.webp 600w, /photos/herfst/binnen-werktplaats-appels-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-werktplaats-appels-1200.jpg" srcset="/photos/herfst/binnen-werktplaats-appels-600.jpg 600w, /photos/herfst/binnen-werktplaats-appels-1200.jpg 1200w" width="570" height="570" alt="Appels liggen droog in de werkplaats">
+							<source type="image/webp" srcset="/photos/herfst/binnen-werktplaats-appels-600.webp 600w, /photos/herfst/binnen-werktplaats-appels-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/binnen-werktplaats-appels-1200.jpg" srcset="/photos/herfst/binnen-werktplaats-appels-600.jpg 600w, /photos/herfst/binnen-werktplaats-appels-1200.jpg 1200w" width="570" height="570" alt="Appels liggen droog in de werkplaats" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Appels liggen droog in de werkplaats</figcaption>
 					</figure>
@@ -316,8 +318,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-aardappels-600.webp 600w, /photos/herfst/binnen-aardappels-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-aardappels-1200.jpg" srcset="/photos/herfst/binnen-aardappels-600.jpg 600w, /photos/herfst/binnen-aardappels-1200.jpg 1200w" width="570" height="570" alt="Aardappels liggen knus onder een jute zak">
+							<source type="image/webp" srcset="/photos/herfst/binnen-aardappels-600.webp 600w, /photos/herfst/binnen-aardappels-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/binnen-aardappels-1200.jpg" srcset="/photos/herfst/binnen-aardappels-600.jpg 600w, /photos/herfst/binnen-aardappels-1200.jpg 1200w" width="570" height="570" alt="Aardappels liggen knus onder een jute zak" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Aardappels liggen knus onder een jute zak</figcaption>
 					</figure>
@@ -325,8 +327,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/tuin-bramen-600.webp 600w, /photos/herfst/tuin-bramen-1200.webp 1200w">
-							<img src="/photos/herfst/tuin-bramen-1200.jpg" srcset="/photos/herfst/tuin-bramen-600.jpg 600w, /photos/herfst/tuin-bramen-1200.jpg 1200w" width="570" height="570" alt="De laatste bramen">
+							<source type="image/webp" srcset="/photos/herfst/tuin-bramen-600.webp 600w, /photos/herfst/tuin-bramen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/tuin-bramen-1200.jpg" srcset="/photos/herfst/tuin-bramen-600.jpg 600w, /photos/herfst/tuin-bramen-1200.jpg 1200w" width="570" height="570" alt="De laatste bramen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De laatste bramen</figcaption>
 					</figure>
@@ -337,8 +339,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-houtstapel-600.webp 600w, /photos/herfst/buiten-houtstapel-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-houtstapel-1200.jpg" srcset="/photos/herfst/buiten-houtstapel-600.jpg 600w, /photos/herfst/buiten-houtstapel-1200.jpg 1200w" width="570" height="570" alt="De houtstapel wordt aangevuld voor de winter">
+							<source type="image/webp" srcset="/photos/herfst/buiten-houtstapel-600.webp 600w, /photos/herfst/buiten-houtstapel-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/buiten-houtstapel-1200.jpg" srcset="/photos/herfst/buiten-houtstapel-600.jpg 600w, /photos/herfst/buiten-houtstapel-1200.jpg 1200w" width="570" height="570" alt="De houtstapel wordt aangevuld voor de winter" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De houtstapel wordt aangevuld voor de winter</figcaption>
 					</figure>
@@ -346,8 +348,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-hout-zagen-600.webp 600w, /photos/herfst/buiten-hout-zagen-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-hout-zagen-1200.jpg" srcset="/photos/herfst/buiten-hout-zagen-600.jpg 600w, /photos/herfst/buiten-hout-zagen-1200.jpg 1200w" width="570" height="570" alt="Cornelie bezig met hout zagen">
+							<source type="image/webp" srcset="/photos/herfst/buiten-hout-zagen-600.webp 600w, /photos/herfst/buiten-hout-zagen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/buiten-hout-zagen-1200.jpg" srcset="/photos/herfst/buiten-hout-zagen-600.jpg 600w, /photos/herfst/buiten-hout-zagen-1200.jpg 1200w" width="570" height="570" alt="Cornelie bezig met hout zagen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Cornelie bezig met hout zagen</figcaption>
 					</figure>
@@ -358,8 +360,8 @@
 				<div class="row">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-kweperen-600.webp 600w, /photos/herfst/binnen-kweperen-1200.webp 1200w, /photos/herfst/binnen-kweperen-2000.webp 2000w">
-							<img src="/photos/herfst/binnen-kweperen-2000.jpg" srcset="/photos/herfst/binnen-kweperen-600.jpg 600w, /photos/herfst/binnen-kweperen-1200.jpg 1200w, /photos/herfst/binnen-kweperen-2000.jpg 2000w" width="1160" height="1160" alt="Kweeperen">
+							<source type="image/webp" srcset="/photos/herfst/binnen-kweperen-600.webp 600w, /photos/herfst/binnen-kweperen-1200.webp 1200w, /photos/herfst/binnen-kweperen-2000.webp 2000w" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px">
+							<img src="/photos/herfst/binnen-kweperen-2000.jpg" srcset="/photos/herfst/binnen-kweperen-600.jpg 600w, /photos/herfst/binnen-kweperen-1200.jpg 1200w, /photos/herfst/binnen-kweperen-2000.jpg 2000w" width="1160" height="1160" alt="Kweeperen" sizes="(max-width: 1200px) calc(100vw - 40px), 1160px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Kweeperen</figcaption>
 					</figure>
@@ -370,8 +372,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-mand-knoflook-600.webp 600w, /photos/herfst/binnen-mand-knoflook-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-mand-knoflook-1200.jpg" srcset="/photos/herfst/binnen-mand-knoflook-600.jpg 600w, /photos/herfst/binnen-mand-knoflook-1200.jpg 1200w" width="570" height="570" alt="Knoflook ligt te drogen">
+							<source type="image/webp" srcset="/photos/herfst/binnen-mand-knoflook-600.webp 600w, /photos/herfst/binnen-mand-knoflook-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/binnen-mand-knoflook-1200.jpg" srcset="/photos/herfst/binnen-mand-knoflook-600.jpg 600w, /photos/herfst/binnen-mand-knoflook-1200.jpg 1200w" width="570" height="570" alt="Knoflook ligt te drogen" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Knoflook ligt te drogen</figcaption>
 					</figure>
@@ -379,8 +381,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-vis-huis-600.webp 600w, /photos/herfst/buiten-vis-huis-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-vis-huis-1200.jpg" srcset="/photos/herfst/buiten-vis-huis-600.jpg 600w, /photos/herfst/buiten-vis-huis-1200.jpg 1200w" width="570" height="570" alt="Het versierde dak van de visserijschuur">
+							<source type="image/webp" srcset="/photos/herfst/buiten-vis-huis-600.webp 600w, /photos/herfst/buiten-vis-huis-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/buiten-vis-huis-1200.jpg" srcset="/photos/herfst/buiten-vis-huis-600.jpg 600w, /photos/herfst/buiten-vis-huis-1200.jpg 1200w" width="570" height="570" alt="Het versierde dak van de visserijschuur" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Het versierde dak van de visserijschuur</figcaption>
 					</figure>
@@ -391,8 +393,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/tuin-kruiwagen-600.webp 600w, /photos/herfst/tuin-kruiwagen-1200.webp 1200w">
-							<img src="/photos/herfst/tuin-kruiwagen-1200.jpg" srcset="/photos/herfst/tuin-kruiwagen-600.jpg 600w, /photos/herfst/tuin-kruiwagen-1200.jpg 1200w" width="570" height="570" alt="Kruiwagen bij de composthoop in de moestuin">
+							<source type="image/webp" srcset="/photos/herfst/tuin-kruiwagen-600.webp 600w, /photos/herfst/tuin-kruiwagen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/tuin-kruiwagen-1200.jpg" srcset="/photos/herfst/tuin-kruiwagen-600.jpg 600w, /photos/herfst/tuin-kruiwagen-1200.jpg 1200w" width="570" height="570" alt="Kruiwagen bij de composthoop in de moestuin" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Kruiwagen bij de composthoop in de moestuin</figcaption>
 					</figure>
@@ -400,8 +402,8 @@
 				<div class="w-50">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/tuin-kool-600.webp 600w, /photos/herfst/tuin-kool-1200.webp 1200w">
-							<img src="/photos/herfst/tuin-kool-1200.jpg" srcset="/photos/herfst/tuin-kool-600.jpg 600w, /photos/herfst/tuin-kool-1200.jpg 1200w" width="570" height="570" alt="De kolen groeien">
+							<source type="image/webp" srcset="/photos/herfst/tuin-kool-600.webp 600w, /photos/herfst/tuin-kool-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+							<img src="/photos/herfst/tuin-kool-1200.jpg" srcset="/photos/herfst/tuin-kool-600.jpg 600w, /photos/herfst/tuin-kool-1200.jpg 1200w" width="570" height="570" alt="De kolen groeien" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De kolen groeien</figcaption>
 					</figure>
@@ -412,8 +414,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/geiten-schuur-600.webp 600w, /photos/herfst/geiten-schuur-1200.webp 1200w">
-							<img src="/photos/herfst/geiten-schuur-1200.jpg" srcset="/photos/herfst/geiten-schuur-600.jpg 600w, /photos/herfst/geiten-schuur-1200.jpg 1200w" width="570" height="570" alt="Geitenschuur">
+							<source type="image/webp" srcset="/photos/herfst/geiten-schuur-600.webp 600w, /photos/herfst/geiten-schuur-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/geiten-schuur-1200.jpg" srcset="/photos/herfst/geiten-schuur-600.jpg 600w, /photos/herfst/geiten-schuur-1200.jpg 1200w" width="570" height="570" alt="Geitenschuur" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Geitenschuur</figcaption>
 					</figure>
@@ -421,8 +423,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-potten-600.webp 600w, /photos/herfst/binnen-potten-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-potten-1200.jpg" srcset="/photos/herfst/binnen-potten-600.jpg 600w, /photos/herfst/binnen-potten-1200.jpg 1200w" width="570" height="570" alt="Vele potten met vergeten bonensoorten">
+							<source type="image/webp" srcset="/photos/herfst/binnen-potten-600.webp 600w, /photos/herfst/binnen-potten-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/binnen-potten-1200.jpg" srcset="/photos/herfst/binnen-potten-600.jpg 600w, /photos/herfst/binnen-potten-1200.jpg 1200w" width="570" height="570" alt="Vele potten met vergeten bonensoorten" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Vele potten met zeldzame vergeten bonensoorten</figcaption>
 					</figure>
@@ -441,8 +443,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/dijk-vuurtoren-600.webp 600w, /photos/herfst/dijk-vuurtoren-1200.webp 1200w">
-							<img src="/photos/herfst/dijk-vuurtoren-1200.jpg" srcset="/photos/herfst/dijk-vuurtoren-600.jpg 600w, /photos/herfst/dijk-vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren in de avondzon">
+							<source type="image/webp" srcset="/photos/herfst/dijk-vuurtoren-600.webp 600w, /photos/herfst/dijk-vuurtoren-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/dijk-vuurtoren-1200.jpg" srcset="/photos/herfst/dijk-vuurtoren-600.jpg 600w, /photos/herfst/dijk-vuurtoren-1200.jpg 1200w" width="570" height="570" alt="De vuurtoren in de avondzon" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De vuurtoren in de avondzon</figcaption>
 					</figure>
@@ -450,8 +452,8 @@
 				<div class="w-40 photo-bottom">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-vuurtoren-plakaat-600.webp 600w, /photos/herfst/buiten-vuurtoren-plakaat-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-vuurtoren-plakaat-1200.jpg" srcset="/photos/herfst/buiten-vuurtoren-plakaat-600.jpg 600w, /photos/herfst/buiten-vuurtoren-plakaat-1200.jpg 1200w" width="570" height="570" alt="Monument plaat op de vuurtoren ter ere van de strontweek">
+							<source type="image/webp" srcset="/photos/herfst/buiten-vuurtoren-plakaat-600.webp 600w, /photos/herfst/buiten-vuurtoren-plakaat-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/buiten-vuurtoren-plakaat-1200.jpg" srcset="/photos/herfst/buiten-vuurtoren-plakaat-600.jpg 600w, /photos/herfst/buiten-vuurtoren-plakaat-1200.jpg 1200w" width="570" height="570" alt="Monument plaat op de vuurtoren ter ere van de strontweek" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption class="dark">Monument plaat op de vuurtoren ter ere van de strontweek</figcaption>
 					</figure>
@@ -462,8 +464,8 @@
 				<div class="w-40">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/binnen-reid-tukje-600.webp 600w, /photos/herfst/binnen-reid-tukje-1200.webp 1200w">
-							<img src="/photos/herfst/binnen-reid-tukje-1200.jpg" srcset="/photos/herfst/binnen-reid-tukje-600.jpg 600w, /photos/herfst/binnen-reid-tukje-1200.jpg 1200w" width="570" height="570" alt="Reid doet een middagtukje samen met de kat">
+							<source type="image/webp" srcset="/photos/herfst/binnen-reid-tukje-600.webp 600w, /photos/herfst/binnen-reid-tukje-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px">
+							<img src="/photos/herfst/binnen-reid-tukje-1200.jpg" srcset="/photos/herfst/binnen-reid-tukje-600.jpg 600w, /photos/herfst/binnen-reid-tukje-1200.jpg 1200w" width="570" height="570" alt="Reid doet een middagtukje samen met de kat" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(40vw - 26px), 454px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>Reid doet een middagtukje samen met de kat</figcaption>
 					</figure>
@@ -471,8 +473,8 @@
 				<div class="w-60">
 					<figure>
 						<picture>
-							<source type="image/webp" srcset="/photos/herfst/buiten-vlam-600.webp 600w, /photos/herfst/buiten-vlam-1200.webp 1200w">
-							<img src="/photos/herfst/buiten-vlam-1200.jpg" srcset="/photos/herfst/buiten-vlam-600.jpg 600w, /photos/herfst/buiten-vlam-1200.jpg 1200w" width="570" height="570" alt="De vlam boven op de vuurtoren brandt tijdens de strontweek">
+							<source type="image/webp" srcset="/photos/herfst/buiten-vlam-600.webp 600w, /photos/herfst/buiten-vlam-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px">
+							<img src="/photos/herfst/buiten-vlam-1200.jpg" srcset="/photos/herfst/buiten-vlam-600.jpg 600w, /photos/herfst/buiten-vlam-1200.jpg 1200w" width="570" height="570" alt="De vlam boven op de vuurtoren brandt tijdens de strontweek" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(60vw - 34px), 686px" loading="lazy" decoding="async">
 						</picture>
 						<figcaption>De vlam boven op de vuurtoren brandt tijdens de strontweek</figcaption>
 					</figure>
@@ -490,8 +492,8 @@
 			<a class="card" href="/winter" rel="noopener" id="article-winter">
 				<span class="card-image">
 					<picture>
-						<source type="image/webp" srcset="/images/social-card-winter-f9f0ee.webp 500w, /images/social-card-winter@2x-f9f0ee.webp 1000w">
-						<img src="/images/social-card-winter-f9f0ee.jpg" srcset="/images/social-card-winter-f9f0ee.jpg 500w, /images/social-card-winter@2x-f9f0ee.jpg 1000w" alt="Winter ronde de vuurtoren" width="570" height="285" loading="lazy">
+						<source type="image/webp" srcset="/images/social-card-winter-f9f0ee.webp 500w, /images/social-card-winter@2x-f9f0ee.webp 1000w" sizes="(max-width: 950px) calc(100vw - 40px), 910px">
+						<img src="/images/social-card-winter-f9f0ee.jpg" srcset="/images/social-card-winter-f9f0ee.jpg 500w, /images/social-card-winter@2x-f9f0ee.jpg 1000w" alt="Winter ronde de vuurtoren" width="570" height="285" loading="lazy" sizes="(max-width: 950px) calc(100vw - 40px), 910px" decoding="async">
 					</picture>
 				</span>
 				<span class="card-text">
@@ -508,8 +510,8 @@
 			<div class="w-50">
 				<figure>
 					<picture>
-						<source type="image/webp" srcset="/photos/herfst/binnen-werkplaats-katrollen-600.webp 600w, /photos/herfst/binnen-werkplaats-katrollen-1200.webp 1200w">
-						<img src="/photos/herfst/binnen-werkplaats-katrollen-600.jpg" srcset="/photos/herfst/binnen-werkplaats-katrollen-600.jpg 600w, /photos/herfst/binnen-werkplaats-katrollen-1200.jpg 1200w" alt="Katrollen in de werkplaats" width="570" height="570" loading="lazy">
+						<source type="image/webp" srcset="/photos/herfst/binnen-werkplaats-katrollen-600.webp 600w, /photos/herfst/binnen-werkplaats-katrollen-1200.webp 1200w" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px">
+						<img src="/photos/herfst/binnen-werkplaats-katrollen-600.jpg" srcset="/photos/herfst/binnen-werkplaats-katrollen-600.jpg 600w, /photos/herfst/binnen-werkplaats-katrollen-1200.jpg 1200w" alt="Katrollen in de werkplaats" width="570" height="570" loading="lazy" sizes="(max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 30px), 570px" decoding="async">
 					</picture>
 					<figcaption>Katrollen in de werkplaats</figcaption>
 				</figure>
@@ -569,6 +571,21 @@
 		</div>
 	</section>
 
+
+	<aside class="book-bar" id="book-bar" hidden aria-label="Het fotoboek De Vuurtoren Rond">
+		<a class="book-bar-main" href="/" data-location="season_bar">
+			<img class="book-bar-cover" src="/images/boek/book-bar-cover-96.jpg" srcset="/images/boek/book-bar-cover-96.jpg 1x, /images/boek/book-bar-cover-192.jpg 2x" width="48" height="48" alt="" loading="lazy" decoding="async">
+			<span class="book-bar-text">
+				<strong>Dit verhaal is nu een fotoboek</strong>
+				<span>Hardcover, 172 pagina’s — €49 incl. verzending NL</span>
+			</span>
+			<span class="book-bar-cta">Bekijk het boek</span>
+		</a>
+		<button type="button" class="book-bar-close" aria-label="Sluiten">
+			<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 2l10 10M12 2L2 12"/></svg>
+		</button>
+	</aside>
+
 	<footer class="inset">
 		<p>
 			<span>©  2019 - <span id="fyear">2023</span> <a href="http://www.jasperhauser.nl" target="_blank" rel="noopener">Jasper Hauser</a> en <a href="http://www.loekbuter.com" target="_blank" rel="noopener">Loek Buter</a> — Algemeen contact via <a href="mailto:info@devuurtorenrond.nl?subject=De%20Vuurtoren%20Rond">info@devuurtorenrond.nl</a></span>
@@ -579,17 +596,9 @@
 	<script async src="/scripts/readtime.js"></script>
 	<script async src="/scripts/nav.js"></script>
 	<script async src="/scripts/image-viewer-carousel.js"></script>
+	<script src="/scripts/book-bar.js" defer></script>
 
-	<script src="https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
-	<script>
-		(function ($) {
-			window.fnames = new Array();
-			window.ftypes = new Array();
-			fnames[0] = 'EMAIL';
-			ftypes[0] = 'email';
-		}(jQuery));
-		var $mcj = jQuery.noConflict(true);
-	</script>
+	<script src="/scripts/newsletter-lazy.js" defer></script>
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-9NLQJJC8C7"></script>
 	<script>
