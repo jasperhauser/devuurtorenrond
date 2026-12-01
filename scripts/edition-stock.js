@@ -28,13 +28,23 @@
 		},
 	};
 
+	// Cap the quantity stepper in this card to what is actually in stock.
+	function limitQuantity(el, max) {
+		var card = el.closest('.edition-card');
+		var input = card && card.querySelector('[data-qty-input]');
+		if (!input) return;
+		input.setAttribute('max', max);
+		input.dispatchEvent(new Event('change', { bubbles: true }));
+	}
+
 	function render(edition, quantity) {
 		var config = CONFIG.editions[edition];
 		var els = document.querySelectorAll('[data-edition-stock="' + edition + '"]');
 		if (!els.length || !config || typeof quantity !== 'number' || quantity <= 0) return;
-		if (config.showAtOrBelow !== null && quantity > config.showAtOrBelow) return;
 
 		els.forEach(function (el) {
+			limitQuantity(el, quantity);
+			if (config.showAtOrBelow !== null && quantity > config.showAtOrBelow) return;
 			el.textContent = quantity;
 			el.hidden = false;
 		});

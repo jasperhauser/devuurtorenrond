@@ -30,8 +30,11 @@
 		var priceEl = control.querySelector('[data-buy-price]');
 		var unitPrice = parseFloat(control.getAttribute('data-unit-price')) || 0;
 		var min = parseInt(input.getAttribute('min'), 10) || 1;
-		var maxAttr = parseInt(input.getAttribute('max'), 10);
-		var max = isNaN(maxAttr) ? null : maxAttr;
+		// Read `max` on demand: edition-stock.js lowers it once live stock is known.
+		function max() {
+			var maxAttr = parseInt(input.getAttribute('max'), 10);
+			return isNaN(maxAttr) ? null : maxAttr;
+		}
 		var baseHref = link.getAttribute('href');
 		var decBtn = control.querySelector('[data-qty-step="-1"]');
 		var incBtn = control.querySelector('[data-qty-step="1"]');
@@ -42,11 +45,11 @@
 				priceEl.textContent = formatPrice(unitPrice * qty);
 			}
 			if (decBtn) decBtn.disabled = qty <= min;
-			if (incBtn) incBtn.disabled = max !== null && qty >= max;
+			if (incBtn) incBtn.disabled = max() !== null && qty >= max();
 		}
 
 		function currentQty() {
-			return clamp(parseInt(input.value, 10), min, max);
+			return clamp(parseInt(input.value, 10), min, max());
 		}
 
 		function commit(qty) {
@@ -57,7 +60,7 @@
 		control.querySelectorAll('[data-qty-step]').forEach(function (btn) {
 			btn.addEventListener('click', function () {
 				var step = parseInt(btn.getAttribute('data-qty-step'), 10) || 0;
-				commit(clamp(currentQty() + step, min, max));
+				commit(clamp(currentQty() + step, min, max()));
 			});
 		});
 
@@ -65,7 +68,7 @@
 		input.addEventListener('input', function () {
 			var raw = parseInt(input.value, 10);
 			if (!isNaN(raw)) {
-				render(clamp(raw, min, max));
+				render(clamp(raw, min, max()));
 			}
 		});
 
