@@ -25,6 +25,7 @@
 	--input-border: rgba(59, 110, 0, 0.35);
 	--input-focus-ring: rgba(59, 110, 0, 0.15);
 	--faq-icon-bg: rgba(59, 110, 0, 0.08);
+	--trust-bg: rgba(59, 110, 0, 0.05);
 	--footer-link: rgba(21, 23, 15, 0.45);
 	--footer-hover: rgba(21, 23, 15, 0.9);
 	--button-neutral-bg: #ffffff;
@@ -166,6 +167,7 @@ a.button:hover {
 .image-pair,
 .book-faq,
 .editions,
+.trust-block,
 .book-grid,
 .project-inner,
 .makers-inner,
@@ -260,6 +262,27 @@ a.button:hover {
 }
 .hero-press-badge a {
 	border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Seasonal (December) badge in the hero */
+.hero-season-badge {
+	font-weight: 400;
+	text-align: center;
+	background: rgba(20, 24, 16, 0.42);
+}
+.hero-season-badge:hover {
+	background: rgba(20, 24, 16, 0.55);
+}
+.hero-season-badge strong {
+	font-weight: 700;
+}
+.hero-season-badge-sep {
+	display: inline-block;
+	width: 1px;
+	height: 1em;
+	margin: 0 10px;
+	vertical-align: -0.15em;
+	background: rgba(255, 255, 255, 0.45);
 }
 
 /* Hero Gallery */
@@ -592,6 +615,48 @@ section.intro, section.editions {
 }
 *:lang(nl) .edition-stock::after {
 	content: ' over';
+}
+
+/* Trust row under the edition cards */
+.trust-block {
+	margin: var(--gap) auto 0;
+}
+.trust-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 10px 22px;
+	padding: 12px 20px;
+	background: var(--trust-bg);
+	border-radius: 6px;
+}
+.pay-chips {
+	display: inline-flex;
+	gap: 6px;
+	flex: none;
+}
+.pay-chip {
+	display: inline-flex;
+	border-radius: 4px;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+	line-height: 0;
+}
+.pay-chip svg {
+	display: block;
+	border-radius: 4px;
+}
+.trust-text {
+	margin: 0;
+	font-family: var(--font-sans);
+	font-size: var(--text-sm);
+	line-height: var(--leading-snug);
+	color: var(--ink-muted);
+	text-align: center;
+}
+.trust-sep {
+	margin: 0 4px;
+	color: var(--ink-soft);
 }
 .edition-copy ul {
 	font-family: var(--font-serif);
@@ -1569,6 +1634,14 @@ dialog .next {
 	.hero-press-badge-wrap {
 		--hero-press-badge-bottom-margin: 110px;
 	}
+	.hero-press-badge {
+		max-width: calc(100vw - 32px);
+		white-space: normal;
+	}
+	.trust-row {
+		gap: 10px 16px;
+		padding: 12px 14px;
+	}
 
 	/* Buy bar */
 	.buy-bar {
@@ -1664,6 +1737,10 @@ dialog .next {
 
 	.edition-card-standard {
 		order: -1;
+	}
+
+	.trust-text {
+		font-size: var(--text-xs);
 	}
 
 	.edition-copy .button {
@@ -1783,6 +1860,7 @@ dialog .next {
 		--input-border: rgba(168, 201, 120, 0.32);
 		--input-focus-ring: rgba(168, 201, 120, 0.2);
 		--faq-icon-bg: rgba(168, 201, 120, 0.12);
+		--trust-bg: rgba(168, 201, 120, 0.07);
 		--footer-link: rgba(255, 255, 255, 0.42);
 		--footer-hover: rgba(240, 245, 232, 0.92);
 		--button-neutral-bg: #252b1f;

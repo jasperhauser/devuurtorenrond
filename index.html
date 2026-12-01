@@ -173,10 +173,10 @@
 					},
 					{
 						"@type": "Question",
-						"name": "Waarom is de prijs van €55 naar €65 gegaan?",
+						"name": "Waarom kost het boek nu €49 in plaats van €65?",
 						"acceptedAnswer": {
 							"@type": "Answer",
-							"text": "De eerste twee maanden gold €55 als introductieprijs. Daarna werd de prijs €65. We hebben De Vuurtoren Rond zelf uitgegeven: druk, bindwerk, ontwerp en verzending, zonder uitgeverij ertussen. Dat geeft vrijheid, maar de kosten komen volledig bij ons te liggen. Een prijs die die kosten dekt is daarom geen bijzaak — het is wat dit boek mogelijk maakt."
+							"text": "De reguliere prijs van de standaardeditie is €65; de eerste twee maanden gold €55 als introductieprijs. Op dit moment is het boek er voor €49, inclusief verzending binnen Nederland — hetzelfde boek, dezelfde oplage. We hebben De Vuurtoren Rond zelf uitgegeven: druk, bindwerk, ontwerp en verzending, zonder uitgeverij ertussen. Dat geeft vrijheid, maar de kosten liggen volledig bij ons. Hoe lang de actieprijs geldt bepalen we per periode; zodra de prijs terug naar €65 gaat, zie je dat hier en op de bestelknop."
 						}
 					},
 					{
@@ -208,7 +208,15 @@
 						"name": "Wanneer wordt mijn bestelling verzonden?",
 						"acceptedAnswer": {
 							"@type": "Answer",
-							"text": "We verzenden lopend, meestal binnen enkele werkdagen. Zodra je pakket onderweg is, ontvang je een e-mail met tracking indien beschikbaar."
+							"text": "We verzenden lopend, meestal binnen enkele werkdagen, stevig verpakt in een doos. In december: bestel vóór 19 december en je boek is normaal gesproken vóór Kerst in huis (Nederland). Zodra je pakket onderweg is, ontvang je een e-mail met tracking indien beschikbaar."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "Kan ik het boek cadeau doen?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "Zeker. Vul bij het afrekenen het bezorgadres van de ontvanger in en gebruik je eigen e-mailadres voor de bevestiging. Wil je het liever zelf inpakken, laat het dan naar jezelf sturen — het boek komt in een stevige doos."
 						}
 					},
 					{
@@ -313,8 +321,8 @@
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Merriweather:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-	<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&family=Merriweather:wght@400;700&display=swap" rel="stylesheet"></noscript>
+	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+	<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet"></noscript>
 	<link href="/styles-boek.css" rel="stylesheet">
 	<script>
 		(function () {
@@ -369,13 +377,11 @@
 			<source type="image/webp" srcset="images/boek/hero-spread-herfst-1250.webp 1250w, images/boek/hero-spread-herfst-1600.webp 1600w, images/boek/hero-spread-herfst-2000.webp 2000w" sizes="100vw">
 			<img class="hero-image" src="images/boek/hero-spread-herfst-1250.jpg" srcset="images/boek/hero-spread-herfst-1250.jpg 1250w, images/boek/hero-spread-herfst-1600.jpg 1600w, images/boek/hero-spread-herfst-2000.jpg 2000w" sizes="100vw" alt="De Vuurtoren Rond — opengeslagen fotoboek op een houten tafel." width="1250" height="1007" fetchpriority="high">
 		</picture>
-		<!-- Pers-badge (september-uitgaven Zeilen/Focus) tijdelijk uit:
 		<div class="hero-press-badge-wrap">
-			<span class="hero-press-badge">
-				In de september-uitgaven van <a href="https://www.zeilen.nl/" target="_blank" rel="noopener">Zeilen</a> en <a href="https://focusmagazine.nl/2026/09/20/loek-buter-de-vuurtoren-rond/" target="_blank" rel="noopener">Focus</a>
-			</span>
+			<a class="hero-press-badge hero-season-badge" href="#edities">
+				<strong>Cadeautip</strong><span class="hero-season-badge-sep" aria-hidden="true"></span>Vóór 19 december besteld, vóór Kerst in huis
+			</a>
 		</div>
-		-->
 		<div class="hero-gallery" aria-label="Boekbeelden">
 			<a class="hero-gallery-thumb" href="#boekbeeld-schoot" aria-label="Boek op schoot">
 				<img src="images/boek/01-schoot-thumb.jpg" alt="" width="100" height="100" loading="lazy" decoding="async" aria-hidden="true">
@@ -433,8 +439,8 @@
 				<div class="edition-copy">
 					<h2>Speciale Editie<span class="edition-stock" data-edition-stock="special" hidden></span></h2>
 					<ul>
-						<li>€15 Korting, was <span style="text-decoration: line-through;">€165</span></li>
 						<li>25 exemplaren voor verzamelaars</li>
+						<li>€15 Korting, was <span style="text-decoration: line-through;">€165</span></li>
 						<li>Twee 30 x 30 cm coverfoto prints</li>
 						<li>Genummerd boek en prints</li>
 						<li>Prints gesigneerd door Loek Buter</li>
@@ -465,8 +471,8 @@
 				<div class="edition-copy">
 					<h2>Standaard Editie<span class="edition-stock" data-edition-stock="standard" hidden></span></h2>
 					<ul>
-						<li>€16 Korting, was <span style="text-decoration: line-through;">€65</span></li>
 						<li>Kleine oplage van 750</li>
+						<li>€16 Korting, was <span style="text-decoration: line-through;">€65</span></li>
 						<li>172 pagina’s, 20 × 25 cm</li>
 						<li>Canvas hardcover, blind embossing</li>
 						<li>Tekst in Nederlands en <a href="/en/" class="lang-switch" data-lang-pref="en" lang="en" hreflang="en">Engels</a></li>
@@ -489,6 +495,13 @@
 				</div>
 			</article>
 		</section>
+		<aside class="trust-block" aria-label="Bestelinformatie">
+			<div class="trust-row">
+				<span class="pay-chips"><span class="pay-chip" title="iDEAL"><svg viewBox="0 0 44 24" width="44" height="24" role="img" aria-label="iDEAL"><rect width="44" height="24" rx="4" fill="#fff"/><text x="22" y="16.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" font-style="italic" fill="#cc0066">iDEAL</text></svg></span><span class="pay-chip" title="Visa"><svg viewBox="0 0 44 24" width="44" height="24" role="img" aria-label="Visa"><rect width="44" height="24" rx="4" fill="#fff"/><text x="22" y="16.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="800" font-style="italic" letter-spacing="0.5" fill="#1a1f71">VISA</text></svg></span><span class="pay-chip" title="Mastercard"><svg viewBox="0 0 44 24" width="44" height="24" role="img" aria-label="Mastercard"><rect width="44" height="24" rx="4" fill="#fff"/><circle cx="18" cy="12" r="7" fill="#eb001b"/><circle cx="26" cy="12" r="7" fill="#f79e1b" fill-opacity="0.9"/></svg></span><span class="pay-chip pay-chip-dark" title="Apple Pay"><svg viewBox="0 0 44 24" width="44" height="24" role="img" aria-label="Apple Pay"><rect width="44" height="24" rx="4" fill="#000"/><text x="22" y="16.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#fff"> Pay</text></svg></span><span class="pay-chip" title="Google Pay"><svg viewBox="0 0 44 24" width="44" height="24" role="img" aria-label="Google Pay"><rect width="44" height="24" rx="4" fill="#fff"/><text x="22" y="16.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#3c4043"><tspan fill="#4285f4">G</tspan> Pay</text></svg></span></span>
+				<p class="trust-text">Veilig afrekenen via Shopify <span class="trust-sep">·</span> Verzending NL inbegrepen <span class="trust-sep">·</span> 14 dagen bedenktijd</p>
+			</div>
+		</aside>
+
 
 		<section class="book-grid" aria-label="Boekdetails">
 			<div class="media-block media-large book-quote-tile">
@@ -659,7 +672,10 @@
 						</div>
 					</div>
 					<figure class="makers-photo media-block">
-						<img class="block-image" src="photos/lente/voorjaar-6-600.jpg" srcset="photos/lente/voorjaar-6-600.jpg 500w, photos/lente/voorjaar-6-1200.jpg 1000w" sizes="(max-width: 768px) min(440px, 100vw), 38vw" alt="Portret van Cornelie en † Reid samen." loading="lazy" decoding="async" width="540" height="540">
+						<picture>
+							<source type="image/webp" srcset="photos/lente/voorjaar-6-600.webp 500w, photos/lente/voorjaar-6-1200.webp 1000w" sizes="(max-width: 768px) min(440px, 100vw), 38vw">
+							<img class="block-image" src="photos/lente/voorjaar-6-600.jpg" srcset="photos/lente/voorjaar-6-600.jpg 500w, photos/lente/voorjaar-6-1200.jpg 1000w" sizes="(max-width: 768px) min(440px, 100vw), 38vw" alt="Portret van Cornelie en † Reid samen." loading="lazy" decoding="async" width="540" height="540">
+						</picture>
 					</figure>
 				</div>
 			</div>
@@ -680,7 +696,10 @@
 							<span class="season-cta">Lees verhaal →</span>
 						</div>
 						<div class="season-card-media">
-							<img class="season-image" src="images/social-card-lente-f7fbe2.jpg" srcset="images/social-card-lente-f7fbe2.jpg 540w, images/social-card-lente@2x-f7fbe2.jpg 1080w" alt="Lente rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							<picture>
+								<source type="image/webp" srcset="images/social-card-lente-f7fbe2.webp 540w, images/social-card-lente@2x-f7fbe2.webp 1080w">
+								<img class="season-image" src="images/social-card-lente-f7fbe2.jpg" srcset="images/social-card-lente-f7fbe2.jpg 540w, images/social-card-lente@2x-f7fbe2.jpg 1080w" alt="Lente rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							</picture>
 						</div>
 					</a>
 					<a class="season-card season-summer" href="/zomer" rel="noopener">
@@ -690,7 +709,10 @@
 							<span class="season-cta">Lees verhaal →</span>
 						</div>
 						<div class="season-card-media">
-							<img class="season-image" src="images/social-card-zomer-fffdf6.jpg" srcset="images/social-card-zomer-fffdf6.jpg 540w, images/social-card-zomer@2x-fffdf6.jpg 1080w" alt="Zomer rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							<picture>
+								<source type="image/webp" srcset="images/social-card-zomer-fffdf6.webp 540w, images/social-card-zomer@2x-fffdf6.webp 1080w">
+								<img class="season-image" src="images/social-card-zomer-fffdf6.jpg" srcset="images/social-card-zomer-fffdf6.jpg 540w, images/social-card-zomer@2x-fffdf6.jpg 1080w" alt="Zomer rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							</picture>
 						</div>
 					</a>
 					<a class="season-card season-autumn" href="/herfst" rel="noopener">
@@ -700,7 +722,10 @@
 							<span class="season-cta">Lees verhaal →</span>
 						</div>
 						<div class="season-card-media">
-							<img class="season-image" src="images/social-card-herfst-fbefe2.jpg" srcset="images/social-card-herfst-fbefe2.jpg 540w, images/social-card-herfst@2x-fbefe2.jpg 1080w" alt="Herfst rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							<picture>
+								<source type="image/webp" srcset="images/social-card-herfst-fbefe2.webp 540w, images/social-card-herfst@2x-fbefe2.webp 1080w">
+								<img class="season-image" src="images/social-card-herfst-fbefe2.jpg" srcset="images/social-card-herfst-fbefe2.jpg 540w, images/social-card-herfst@2x-fbefe2.jpg 1080w" alt="Herfst rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							</picture>
 						</div>
 					</a>
 					<a class="season-card season-winter" href="/winter" rel="noopener">
@@ -710,7 +735,10 @@
 							<span class="season-cta">Lees verhaal →</span>
 						</div>
 						<div class="season-card-media">
-							<img class="season-image" src="images/social-card-winter-f9f0ee.jpg" srcset="images/social-card-winter-f9f0ee.jpg 540w, images/social-card-winter@2x-f9f0ee.jpg 1080w" alt="Winter rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							<picture>
+								<source type="image/webp" srcset="images/social-card-winter-f9f0ee.webp 540w, images/social-card-winter@2x-f9f0ee.webp 1080w">
+								<img class="season-image" src="images/social-card-winter-f9f0ee.jpg" srcset="images/social-card-winter-f9f0ee.jpg 540w, images/social-card-winter@2x-f9f0ee.jpg 1080w" alt="Winter rond de Vuurtoren — seizoensverhaal" width="540" height="272" loading="lazy" decoding="async">
+							</picture>
 						</div>
 					</a>
 				</div>
@@ -734,8 +762,8 @@
 					<p>Nee. Alleen de speciale editie (oplage&nbsp;25) is genummerd en gesigneerd door Loek en Jasper.</p>
 				</details>
 				<details class="book-faq-item" id="prijs">
-					<summary>Waarom is de prijs van €55 naar €65 gegaan?</summary>
-					<p>De eerste twee maanden gold €55 als introductieprijs. Daarna werd de prijs €65. We hebben <em>De Vuurtoren Rond</em> zelf uitgegeven: druk, bindwerk, ontwerp en verzending, zonder uitgeverij ertussen. Dat geeft vrijheid, maar de kosten komen volledig bij ons te liggen. Een prijs die die kosten dekt is daarom geen bijzaak — het is wat dit boek mogelijk maakt.</p>
+					<summary>Waarom kost het boek nu €49 in plaats van €65?</summary>
+					<p>De reguliere prijs van de standaardeditie is €65; de eerste twee maanden gold €55 als introductieprijs. Op dit moment is het boek er voor <strong>€49</strong>, inclusief verzending binnen Nederland — hetzelfde boek, dezelfde oplage. We hebben <em>De Vuurtoren Rond</em> zelf uitgegeven: druk, bindwerk, ontwerp en verzending, zonder uitgeverij ertussen. Dat geeft vrijheid, maar de kosten liggen volledig bij ons. Hoe lang de actieprijs geldt bepalen we per periode; zodra de prijs terug naar €65 gaat, zie je dat hier en op de bestelknop.</p>
 				</details>
 				<details class="book-faq-item">
 					<summary>Is het boek tweetalig?</summary>
@@ -751,7 +779,11 @@
 				</details>
 				<details class="book-faq-item">
 					<summary>Wanneer wordt mijn bestelling verzonden?</summary>
-					<p>We verzenden lopend, meestal binnen enkele werkdagen. Zodra je pakket onderweg is, ontvang je een e-mail met tracking indien beschikbaar.</p>
+					<p>We verzenden lopend, meestal binnen enkele werkdagen, stevig verpakt in een doos. In december: bestel vóór 19 december en je boek is normaal gesproken vóór Kerst in huis (Nederland). Zodra je pakket onderweg is, ontvang je een e-mail met tracking indien beschikbaar.</p>
+				</details>
+				<details class="book-faq-item">
+					<summary>Kan ik het boek cadeau doen?</summary>
+					<p>Zeker. Vul bij het afrekenen het bezorgadres van de ontvanger in en gebruik je eigen e-mailadres voor de bevestiging. Wil je het liever zelf inpakken, laat het dan naar jezelf sturen — het boek komt in een stevige doos en is zo klaar om te geven.</p>
 				</details>
 				<details class="book-faq-item">
 					<summary>Verzend je ook naar het buitenland?</summary>
@@ -846,7 +878,10 @@
 					</div>
 				</div>
 				<figure class="newsletter-photo media-block">
-					<img class="block-image" src="photos/home/portret-rc-500-9ba9c2.jpg" srcset="photos/home/portret-rc-500-9ba9c2.jpg 500w, photos/home/portret-rc-1000-9ba9c2.jpg 1000w" sizes="(max-width: 768px) min(440px, 100vw), 42vw" alt="Portret van Cornelie en † Reid samen." loading="lazy" decoding="async" width="540" height="540">
+					<picture>
+						<source type="image/webp" srcset="photos/home/portret-rc-500-9ba9c2.webp 500w, photos/home/portret-rc-1000-9ba9c2.webp 1000w" sizes="(max-width: 768px) min(440px, 100vw), 42vw">
+						<img class="block-image" src="photos/home/portret-rc-500-9ba9c2.jpg" srcset="photos/home/portret-rc-500-9ba9c2.jpg 500w, photos/home/portret-rc-1000-9ba9c2.jpg 1000w" sizes="(max-width: 768px) min(440px, 100vw), 42vw" alt="Portret van Cornelie en † Reid samen." loading="lazy" decoding="async" width="540" height="540">
+					</picture>
 				</figure>
 			</div>
 		</section>
